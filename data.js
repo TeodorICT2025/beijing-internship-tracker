@@ -3,7 +3,7 @@
 window.COMPANY_META = {
   startDate: "2026-12-29",
   perDay: 5,
-  updatedAt: "2026-12-29",
+  updatedAt: "2026-12-30",
   title: "北京 · AI 推理方向暑期实习目标公司",
   author: "为 Teodor Melega 定制",
   note: "创始人联系方式仅收录公开可核查渠道；详情与来源见每张卡片。"
@@ -640,6 +640,124 @@ window.COMPANY_DATA = JSON.parse(`[
     "sources": [
       "https://www.mobvoi.com/",
       "https://zh.wikipedia.org/wiki/%E5%87%BA%E9%97%A8%E9%97%AE%E9%97%AE"
+    ]
+  },
+  {
+    "name_en": "Pony.ai",
+    "name_zh": "小马智行（北京小马智行科技有限公司）",
+    "city": "北京（总部，另有广州/硅谷/上海等研发中心）",
+    "founded_year": "2016",
+    "category": "自动驾驶 / 端侧 AI 推理",
+    "founders": [
+      { "name": "彭军 (James Peng)", "title": "联合创始人、CEO（前百度自动驾驶首席架构师、前 Google）", "contact": "未公开", "contact_note": "官网 pony.ai 招聘/团队页公开" },
+      { "name": "楼天城 (Lou Tiancheng)", "title": "联合创始人、CTO（连续 11 年 TopCoder 中国区冠军、两届 Google Code Jam 全球冠军）", "contact": "未公开", "contact_note": "官网 pony.ai 团队页公开" }
+    ],
+    "goal": "让自动驾驶触手可及，打造全球领先的自动驾驶与移动出行技术。",
+    "alignment": "自动驾驶是「边缘 AI 推理」的极致场景——车载芯片上实时低延迟做感知/规划推理，并融合摄像头、雷达等传感器信号。这直接命中 Teodor 的 EE + 信号处理 + 边缘推理兴趣；而联合创始人楼天城是竞赛传奇（TopCoder/Code Jam 世界冠军、清华），与 Teodor 的数学奥赛 4 金 + 竞赛编程背景天然同频，是「竞赛背景 + 边缘 AI」双重契合的稀缺标的。",
+    "fit_reasons": [
+      "楼天城为 TopCoder/Google Code Jam 世界冠军，与 Teodor 的数学奥赛 4 金 + 竞赛编程背景高度同频",
+      "自动驾驶 = 车载芯片实时低延迟边缘推理 + 传感器信号融合，直接命中 EE + 信号处理 + 边缘 AI 兴趣",
+      "C++/Python 底层系统与感知算法岗需求旺盛，匹配竞赛编程能力",
+      "北京总部 + 大量实习/校招岗，对国际背景学生友好"
+    ],
+    "reasoning": "小马智行把 Teodor 最强的两个标签——竞赛数学/编程 与 边缘 AI 推理——同时命中，且创始团队（楼天城）本身就是竞赛出身，是最「对口」的自动驾驶/端侧推理目标。",
+    "sources": [
+      "https://pony.ai/story",
+      "https://pony.ai/about"
+    ]
+  },
+  {
+    "name_en": "Unisound",
+    "name_zh": "云知声（北京云知声信息技术有限公司）",
+    "city": "北京（总部）",
+    "founded_year": "2012",
+    "category": "语音 AI / 端侧智能芯片 / 大模型（智慧医疗 + 智慧生活）",
+    "founders": [
+      { "name": "黄伟 (Huang Wei)", "title": "创始人兼 CEO（博士，前摩托罗拉）", "contact": "未公开", "contact_note": "官网 unisound.com 及港交所披露（AGI 第一股）公开" }
+    ],
+    "goal": "在中国生产智能，让全球共享智能——语音识别 + 自然语言理解 + AI 芯片 + 多模态大模型，服务智慧医疗与智慧生活。",
+    "alignment": "云知声从语音识别起步，自研 AI 语音芯片累计出货超一亿颗，端侧智能积累深厚；其远场语音、降噪与信号处理技术，与 Teodor 的 SDR（噪声滤波、电路设计、数学建模）高度同源；端侧芯片 + 低功耗推理直接命中「小设备低延迟低功耗边缘 AI 推理」兴趣，是「信号处理 + 硬件 + AI」三合一的高契合标的。",
+    "fit_reasons": [
+      "远场语音、降噪等信号处理技术，与 SDR 的噪声滤波/电路设计/数学建模直接同源",
+      "自研 AI 语音芯片（端侧出货超一亿颗）+ 低功耗推理，命中「小设备低延迟低功耗边缘推理」兴趣",
+      "语音识别、NLU、模型量化与推理优化岗需要 C++/Python + 数学，匹配竞赛编程 + 数奥 4 金",
+      "北京总部，港交所上市企业，实习/校招体系成熟"
+    ],
+    "reasoning": "云知声是「信号处理 + AI 芯片 + 大模型」一体化的北京语音 AI 龙头，能把 Teodor 的信号处理、硬件与边缘推理兴趣同时用上，方向契合度极高。",
+    "sources": [
+      "https://unisound.com/news/183",
+      "https://news.qq.com/rain/a/20260518A06Q6500"
+    ]
+  },
+  {
+    "name_en": "DeepLang AI",
+    "name_zh": "深言科技（北京深言科技有限责任公司）",
+    "city": "北京（总部，清华系）",
+    "founded_year": "2022",
+    "category": "NLP 大模型 / 文本智能引擎（低幻觉、结构化可验证）",
+    "founders": [
+      { "name": "岂凡超 (Qi Fanchao)", "title": "创始人（清华自然语言处理实验室 THUNLP + 智源研究院背景）", "contact": "未公开", "contact_note": "清华电子系/官网公开报道" }
+    ],
+    "goal": "打造基于大规模预训练模型的新一代智能文本信息处理引擎，聚焦「低幻觉、结构化可验证」的语言模型训练与落地。",
+    "alignment": "深言科技孵化自清华 NLP 实验室（THUNLP）与智源研究院，与导师 Gene Wen 的清华 AI 背景同源；其「低幻觉、结构化可验证」的语言模型与推理方向，需要数学建模 + Python/C++ 工程；语言建模、语义理解与知识结构化的底层能力，正契合 Teodor 的数学竞赛功底与 AI reasoning 兴趣，是清华系研究型实习的优质入口。",
+    "fit_reasons": [
+      "清华系 NLP 大模型（THUNLP + 智源孵化），与导师 Gene Wen 的清华 AI 推理背景同源，易获研究型指导",
+      "「低幻觉、结构化可验证」的推理方向，契合 AI reasoning 兴趣与数学建模能力",
+      "语言建模/语义理解/知识结构化岗需要 Python/C++ + 数学，匹配竞赛编程 + 数奥 4 金",
+      "北京总部，研究型实习机会（面向在读学生）"
+    ],
+    "reasoning": "深言科技是清华系 NLP 大模型公司，学术脉络与 Teodor 导师的清华 AI 背景直接相通，且方向落在「结构化可验证的推理」，是研究型实习的理想入口。",
+    "sources": [
+      "https://www.ee.tsinghua.edu.cn/info/1076/4940.htm",
+      "http://mp.weixin.qq.com/s?__biz=MzUxODI3MTcwNQ==&mid=2247571152&idx=1&sn=c19f833aa9e62d890cdeaff0b489deb2"
+    ]
+  },
+  {
+    "name_en": "OrionStar",
+    "name_zh": "猎户星空（北京猎户星空科技有限公司）",
+    "city": "北京（总部）",
+    "founded_year": "2016",
+    "category": "服务机器人 / 企业级大模型 / 端侧推理",
+    "founders": [
+      { "name": "傅盛 (Fu Sheng)", "title": "创始人、董事长（猎豹移动董事长兼 CEO）", "contact": "未公开", "contact_note": "官网 orionstar.com / 猎豹移动公开渠道" }
+    ],
+    "goal": "打造「真有用」的 AI 机器人与企业应用大模型（Orion 系列），让大模型在企业与终端场景真正落地。",
+    "alignment": "猎户星空发布的 Orion-14B 大模型强调「140 亿参数实现千亿参数效果、可在千元显卡上运行」，本质是「小模型 + 高效端侧/低成本推理」，直接命中 Teodor 的「小设备低延迟低功耗边缘 AI 推理」兴趣；服务机器人「硬件 + AI」的定位，与他的 EE、电路/信号处理背景契合；模型蒸馏/量化/推理优化岗需要数学 + C++/Python，匹配其竞赛功底。",
+    "fit_reasons": [
+      "Orion-14B「千元显卡可运行」的小模型高效推理路线，直接命中「低延迟低功耗边缘推理」兴趣",
+      "服务机器人「硬件 + AI」一体化，契合 EE、电路/信号处理与嵌入式背景",
+      "模型蒸馏/量化/推理优化岗需要数学 + C++/Python，匹配竞赛编程 + 数奥 4 金",
+      "北京总部，企业级大模型 + 机器人双赛道，实习场景务实"
+    ],
+    "reasoning": "猎户星空把「端侧高效推理」和「机器人硬件 + AI」结合在一起，与 Teodor 的边缘推理兴趣和硬件背景双向契合，是差异化明显的目标。",
+    "sources": [
+      "https://pitchhub.36kr.com/project/1679634092675842",
+      "https://huggingface.co/OrionStarAI/Orion-14B-Base"
+    ]
+  },
+  {
+    "name_en": "Megvii",
+    "name_zh": "旷视科技（北京旷视科技有限公司）",
+    "city": "北京（总部，海淀区）",
+    "founded_year": "2011",
+    "category": "计算机视觉 / 边缘 AI / 大模型（AI 四小龙之一）",
+    "founders": [
+      { "name": "印奇 (Yin Qi)", "title": "联合创始人（清华姚班；2026 年初转任阶跃星辰 CEO）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" },
+      { "name": "唐文斌", "title": "联合创始人、CTO（清华）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" },
+      { "name": "杨沐", "title": "联合创始人（清华）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" }
+    ],
+    "goal": "用人工智能造福人类——计算机视觉、边缘计算与深度学习框架（天元 MegEngine），推动 AI 在物联与边缘端落地。",
+    "alignment": "旷视是中国「AI 四小龙」之一，深耕 CV、边缘 AI 与端侧部署（天元 MegEngine 框架、端侧推理），与 Teodor 的「边缘 AI 推理 + 信号处理」方向契合；其算法量产与工程化需要扎实的 C++/Python；清华姚班创始团队与导师 Gene Wen 的清华 AI 背景同源，便于建立学术/人脉联系。",
+    "fit_reasons": [
+      "边缘 AI 与端侧部署（天元 MegEngine、端侧推理）契合「小设备低延迟低功耗推理」兴趣",
+      "CV/信号处理 + 算法量产，契合 EE、信号处理与 C++/Python 工程背景",
+      "清华姚班创始团队，与导师 Gene Wen 的清华 AI 背景同源",
+      "北京总部（海淀），AI 四小龙之一，实习体系成熟"
+    ],
+    "reasoning": "旷视是北京 CV 与边缘 AI 的头部公司，端侧推理方向与 Teodor 的边缘推理兴趣契合，清华系背景也与导师网络相通，是经典的高匹配目标（注：联合创始人印奇 2026 年初已转任阶跃星辰）。",
+    "sources": [
+      "https://wap.stockstar.com/detail/IG2026012600034536",
+      "https://www.tmtpost.com/7857596.html"
     ]
   }
 ]`);
