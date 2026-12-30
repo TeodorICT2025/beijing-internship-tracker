@@ -1,33 +1,38 @@
-// 北京 · AI 推理方向暑期实习目标公司 数据文件
-// 说明：每天解锁 5 家（按顺序）。本文件会被每日定时任务自动追加新公司。
+// Beijing · AI inference internship target companies — data
+// Reveals 5 companies per day (in order). Appended automatically by a daily scheduled task.
 window.COMPANY_META = {
-  startDate: "2026-12-29",
-  perDay: 5,
-  updatedAt: "2026-12-30",
-  title: "北京 · AI 推理方向暑期实习目标公司",
-  author: "为 Teodor Melega 定制",
-  note: "创始人联系方式仅收录公开可核查渠道；详情与来源见每张卡片。"
+  "startDate": "2026-12-29",
+  "perDay": 5,
+  "updatedAt": "2026-12-30",
+  "title": "Beijing · AI Inference Internship Targets",
+  "author": "Curated for Teodor Melega",
+  "note": "Founder contact info only includes publicly verifiable channels; see each card for details and sources."
 };
 
-window.COMPANY_DATA = JSON.parse(`[
+window.COMPANY_DATA = [
   {
     "name_en": "SiliconFlow",
     "name_zh": "硅基流动（北京硅基流动科技股份有限公司）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2023",
-    "category": "AI 推理基础设施",
+    "category": "AI Inference Infrastructure",
     "founders": [
-      { "name": "袁进辉（Jinhui Yuan）", "title": "创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "官方招聘邮箱 talent@siliconflow.cn、商务邮箱 contact@siliconflow.cn（官网/公众号公开）；清华计算机博士，师从张钹院士，曾任微软亚洲研究院主管研究员、一流科技(OneFlow)创始人" }
+      {
+        "name": "袁进辉（Jinhui Yuan）",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Official recruiting email talent@siliconflow.cn and business email contact@siliconflow.cn (public on the website/official WeChat account); Tsinghua PhD in computer science, a student of Academician Zhang Bo, former Principal Researcher at Microsoft Research Asia and founder of OneFlow"
+      }
     ],
-    "goal": "打造开放、独立的大模型词元(Token)供应平台与 AI 基础设施，通过算法、系统与硬件协同创新提供开箱即用的高性能推理服务，加速 AGI 普惠化。",
-    "alignment": "硅基流动的业务核心正是 AI 推理底层基础设施——自研推理引擎 SiliconLLM、OneDiff、SGLang 生态、CUDA/Triton 算子优化、模型量化与投机采样，以及十余款芯片（含昇腾等国产芯片）的适配与低延迟高吞吐部署，与 Teodor「AI/ML 改进信号处理并在小型设备上低延迟低功耗做边缘 AI 推理」的研究兴趣几乎无缝对接。他的竞赛级 C++/Python 与强数学背景直接支撑算子/量化/投机采样等算法与系统工程；电路板设计、Arduino 时序电路、SDR 接收机与噪声滤波经历则契合公司软硬协同、异构硬件适配的方向。导师 Gene Wen 在清华的 AI 推理研究背景也能帮他快速切入该领域。",
+    "goal": "Build an open, independent large-model token supply platform and AI infrastructure; through coordinated innovation across algorithms, systems, and hardware, deliver turnkey high-performance inference services and accelerate the democratization of AGI.",
+    "alignment": "SiliconFlow's core business is precisely low-level AI inference infrastructure — its self-developed inference engines SiliconLLM, OneDiff, and the SGLang ecosystem, CUDA/Triton operator optimization, model quantization and speculative decoding, plus adaptation and low-latency, high-throughput deployment across more than ten chips (including domestic chips such as Ascend) — which aligns almost seamlessly with Teodor's research interest in using AI/ML to improve signal processing and run edge AI inference with low latency and low power on small devices. His competition-level C++/Python and strong math background directly support algorithm and systems engineering such as operator development, quantization, and speculative decoding; his experience in circuit board design, Arduino sequential circuits, SDR receivers, and noise filtering fits the company's software-hardware co-design and heterogeneous hardware adaptation direction. His advisor Gene Wen's AI inference research background at Tsinghua can also help him ramp up quickly in this field.",
     "fit_reasons": [
-      "推理引擎/算子优化岗要求扎实的 C++/Python 底层系统能力，与 Teodor 的竞赛编程和数学金牌背景高度匹配，利于量化、投机采样、算子等算法研发",
-      "公司专注低延迟高吞吐推理加速（SiliconLLM/OneDiff/SGLang），与 Teodor 小设备低延迟低功耗边缘推理的研究兴趣直接契合",
-      "公司在多硬件平台（昇腾、国产芯片等十余款）做推理适配与软硬协同，正需电路板设计、Arduino、电路仿真与调试背景的复合人才",
-      "2027 届校园招聘与实习通道已开启（投递 talent@siliconflow.cn），与 Teodor 2027 暑期北京实习时间点完全匹配"
+      "Inference engine/operator optimization roles require solid low-level C++/Python systems skills, which closely match Teodor's competitive programming and math gold medal background and suit algorithm work in quantization, speculative sampling, and operators",
+      "The company focuses on low-latency, high-throughput inference acceleration (SiliconLLM/OneDiff/SGLang), directly matching Teodor's research interest in low-latency, low-power edge inference on small devices",
+      "The company adapts inference to multiple hardware platforms (Ascend and more than ten domestic chips) with software-hardware co-design, precisely needing interdisciplinary talent with circuit board design, Arduino, circuit simulation, and debugging experience",
+      "Campus recruiting and internship channels for the 2027 cohort are already open (apply to talent@siliconflow.cn), matching Teodor's summer-2027 Beijing internship timeline perfectly"
     ],
-    "reasoning": "硅基流动是国内领先的 AI 推理基础设施公司，2026 年连续完成多轮融资、冲刺港股 IPO，大量开放推理引擎与芯片适配岗位；其「低延迟高吞吐推理 + 异构硬件适配」方向与 Teodor 的 EE + 信号处理 + 数学竞赛 + 边缘 AI 推理兴趣高度重合。",
+    "reasoning": "SiliconFlow is a leading domestic AI inference infrastructure company that closed multiple funding rounds in 2026 and is sprinting toward a Hong Kong IPO, with many open roles in inference engines and chip adaptation; its 'low-latency, high-throughput inference + heterogeneous hardware adaptation' direction overlaps strongly with Teodor's EE + signal processing + math competition + edge AI inference interests.",
     "sources": [
       "https://stcn.com/article/detail/4310314.html",
       "https://www.siliconflow.cn/news/91919bed-fa3d-41d5-b473-1c4ef6afa03e",
@@ -38,24 +43,44 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Infinigence AI",
     "name_zh": "无问芯穹（上海无问芯穹智能科技股份有限公司）",
-    "city": "总部上海（徐汇区），北京有研发中心（海淀区）",
+    "city": "HQ Shanghai (Xuhui District), with an R&D center in Beijing (Haidian District)",
     "founded_year": "2023",
-    "category": "AI 推理基础设施",
+    "category": "AI Inference Infrastructure",
     "founders": [
-      { "name": "汪玉 (Yu Wang)", "title": "发起人/创始人，清华大学电子工程系长聘教授、IEEE Fellow", "contact": "未公开", "contact_note": "公司统一招聘邮箱 hr@infini-ai.com（官网『联系我们』页）" },
-      { "name": "夏立雪", "title": "联合创始人兼 CEO", "contact": "未公开", "contact_note": "见官网团队介绍页及公开报道" },
-      { "name": "戴国浩", "title": "联合创始人兼首席科学家", "contact": "未公开", "contact_note": "见官网团队介绍页" },
-      { "name": "李伯勋", "title": "首席技术官（CTO）", "contact": "未公开", "contact_note": "见官网团队介绍页" }
+      {
+        "name": "汪玉 (Yu Wang)",
+        "title": "Initiator/Founder, tenured professor in Tsinghua University's Department of Electronic Engineering, IEEE Fellow",
+        "contact": "未公开",
+        "contact_note": "Company-wide recruiting email hr@infini-ai.com (on the website's 'Contact Us' page)"
+      },
+      {
+        "name": "夏立雪",
+        "title": "Co-founder & CEO",
+        "contact": "未公开",
+        "contact_note": "See the website's team introduction page and public reports"
+      },
+      {
+        "name": "戴国浩",
+        "title": "Co-founder & Chief Scientist",
+        "contact": "未公开",
+        "contact_note": "See the website's team introduction page"
+      },
+      {
+        "name": "李伯勋",
+        "title": "Chief Technology Officer (CTO)",
+        "contact": "未公开",
+        "contact_note": "See the website's team introduction page"
+      }
     ],
-    "goal": "释放无穹智能，让 AGI 触手可及——以自主式 AI 基础设施底座让 AI 成本万倍下降、普惠千行百业。",
-    "alignment": "Teodor 的电气与系统工程、信号处理（SDR 接收机）、数学竞赛金牌、C++/Python 与电路板/FPGA 级软硬协同能力，正好落在无问芯穹「软硬协同 + 多元异构」的核心技术区。公司由清华电子系教授汪玉发起，本质是电子工程 × AI 推理优化的产物；其产品围绕大模型推理全链路优化（FlashDecoding++、FPGA 推理 IP FlightLLM、开源端侧全模态模型 Megrez-3B-Omni 等），与 Teodor 想做的「AI 改进信号处理 + 边缘 AI 低延迟低功耗推理」高度重合，而其竞赛数学功底在算子优化、量化剪枝与调度算法中非常受用。",
+    "goal": "Unleash boundless intelligence and make AGI within reach — using an autonomous AI infrastructure foundation to cut AI costs ten-thousandfold and make it accessible to every industry.",
+    "alignment": "Teodor's electrical and systems engineering, signal processing (SDR receivers), math competition gold medals, C++/Python, and circuit-board/FPGA-level software-hardware co-design abilities sit squarely in Infinigence AI's core technology zone of 'software-hardware co-design + heterogeneous multi-hardware.' The company was initiated by Tsinghua EE professor Wang Yu and is essentially a product of electronic engineering × AI inference optimization; its products center on full-chain LLM inference optimization (FlashDecoding++, the FPGA inference IP FlightLLM, the open-source on-device multimodal model Megrez-3B-Omni, etc.), which overlaps strongly with Teodor's goal of 'AI-improved signal processing + low-latency, low-power edge AI inference,' while his competitive math background is highly valuable in operator optimization, quantization/pruning, and scheduling algorithms.",
     "fit_reasons": [
-      "方向契合：公司专注大模型推理优化与端侧/边缘推理（开源端侧模型 Megrez-3B-Omni、FPGA 推理 IP FlightLLM），与 Teodor 的边缘 AI 低延迟低功耗推理研究兴趣直接对口",
-      "软硬协同背景：核心是「M 种模型 × N 种芯片」的软硬协同优化，正需 Teodor 的电路板设计、Arduino、硬件调试与 C++/Python 工程能力",
-      "学术基因 + 数学竞赛：由清华电子系汪玉教授发起，重视算子级/算法级优化，Teodor 的数奥 4 金在量化、剪枝、调度与编译优化中极具优势",
-      "北京有研发中心且招实习生：公司在海淀区设办公室，公开招募北京地区技术类实习生"
+      "Strong direction fit: the company focuses on LLM inference optimization and on-device/edge inference (the open-source on-device model Megrez-3B-Omni, the FPGA inference IP FlightLLM), directly matching Teodor's research interest in low-latency, low-power edge AI inference",
+      "Software-hardware co-design background: at its core is 'M models × N chips' software-hardware co-optimization, precisely needing Teodor's circuit board design, Arduino, hardware debugging, and C++/Python engineering skills",
+      "Academic lineage + math competition: initiated by Tsinghua EE professor Wang Yu, it values operator/algorithm-level optimization, where Teodor's four math Olympiad gold medals are a major advantage in quantization, pruning, scheduling, and compiler optimization",
+      "R&D center in Beijing and hiring interns: the company has an office in Haidian District and openly recruits technical interns in the Beijing area"
     ],
-    "reasoning": "无问芯穹是清华系、以异构算力调度与 AI 推理优化为核心的头部 AI 基础设施公司，同时命中 Teodor 的电子工程+信号处理技能、数学竞赛强项与边缘 AI 推理兴趣，且北京有办公室并招实习生。",
+    "reasoning": "Infinigence AI is a leading Tsinghua-affiliated AI infrastructure company centered on heterogeneous compute scheduling and AI inference optimization, simultaneously hitting Teodor's EE + signal processing skills, his math competition strengths, and his edge AI inference interest, with a Beijing office and open intern hiring.",
     "sources": [
       "https://www.infinigence-ai.com/about-us.html",
       "https://www.infinigence-ai.com/contact-us.html",
@@ -65,21 +90,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "HPC-AI Technology (Colossal-AI)",
     "name_zh": "北京潞晨科技有限公司（潞晨科技 / HPCAI）",
-    "city": "总部北京（大兴区），另设上海、新加坡办公室",
+    "city": "HQ Beijing (Daxing District), with additional offices in Shanghai and Singapore",
     "founded_year": "2021",
-    "category": "AI 基础设施（大模型训练与推理加速）",
+    "category": "AI Infrastructure (LLM training and inference acceleration)",
     "founders": [
-      { "name": "尤洋 (Yang You)", "title": "创始人兼董事长，新加坡国立大学计算机系校长青年教授", "contact": "https://www.comp.nus.edu.sg/~youy/", "contact_note": "官网「关于我们」团队页链接的创始人个人主页（新加坡国立大学）" }
+      {
+        "name": "尤洋 (Yang You)",
+        "title": "Founder & Chairman, Presidential Young Professor in the Department of Computer Science at the National University of Singapore",
+        "contact": "https://www.comp.nus.edu.sg/~youy/",
+        "contact_note": "Founder's personal homepage (National University of Singapore), linked from the 'About Us' team page on the website"
+      }
     ],
-    "goal": "解放 AI 生产力，打造世界级的大模型开发、部署与应用平台，通过高效分布式训练与推理加速，帮助企业低成本落地大模型。",
-    "alignment": "Teodor 的电气工程 + 信号处理 + 强数学竞赛 + C++/Python 工程能力，恰好命中潞晨科技「大模型分布式训练与推理加速」的核心：公司招聘明确把「获得过编程竞赛奖项」列为加分项，Teodor 的罗马尼亚数奥 4 金与竞赛编程正是其算子/并行优化岗位所需；他「AI/ML 改进信号处理并在小型设备低延迟低功耗运行」的兴趣，与其推理优化主线（SGLang/vLLM 调度、KV Cache、GPU Kernel 优化、低 TTFT 高吞吐）高度对口；其 Arduino、电路板与 SDR 硬件功底又契合公司「国产芯片 AI 基础设施与异构芯片适配」方向。",
+    "goal": "Liberate AI productivity and build a world-class LLM development, deployment, and application platform; through efficient distributed training and inference acceleration, help enterprises deploy large models at low cost.",
+    "alignment": "Teodor's electrical engineering + signal processing + strong math competition + C++/Python engineering skills hit exactly the core of HPC-AI's 'distributed LLM training and inference acceleration': the company's hiring explicitly lists 'programming competition awards' as a plus, and Teodor's four Romanian math Olympiad gold medals plus competitive programming are exactly what its operator/parallel-optimization roles need; his interest in 'using AI/ML to improve signal processing and run on small devices with low latency and low power' maps closely onto its inference-optimization main line (SGLang/vLLM scheduling, KV cache, GPU kernel optimization, low TTFT and high throughput); and his Arduino, circuit board, and SDR hardware skills fit the company's 'domestic-chip AI infrastructure and heterogeneous chip adaptation' direction.",
     "fit_reasons": [
-      "数学竞赛 + 信号处理背景契合算子/并行优化：招聘明确把编程竞赛奖项列为加分项，数奥 4 金 + C++/Python 竞赛编程正是核心能力",
-      "边缘 AI 推理兴趣与「推理加速」主线直接对口：官方有「大模型推理优化实习生」岗位（Base 北京大兴区）",
-      "电气/硬件功底契合国产芯片与异构硬件适配：Arduino、电路板设计与 SDR 经验在推理部署侧价值独特",
-      "总部就在北京且官方明确招实习生，与 2027 暑期北京实习目标完全吻合"
+      "Math competition + signal processing background fits operator/parallel optimization: hiring explicitly lists programming competition awards as a plus, and four math Olympiad gold medals + competitive C++/Python are the core capabilities",
+      "Edge AI inference interest directly matches the 'inference acceleration' main line: there is an official 'LLM Inference Optimization Intern' role (based in Beijing Daxing District)",
+      "Electrical/hardware skills fit domestic-chip and heterogeneous hardware adaptation: Arduino, circuit board design, and SDR experience are uniquely valuable on the inference deployment side",
+      "HQ is in Beijing and it explicitly hires interns, fully matching the summer-2027 Beijing internship goal"
     ],
-    "reasoning": "潞晨科技是国内少数以「大模型分布式训练与推理加速」为内核、总部在北京且明确招实习生的 AI 基础设施公司，与 Teodor 的数学竞赛、信号处理、C++/Python 与边缘 AI 推理兴趣高度契合。",
+    "reasoning": "HPC-AI is one of the few domestic AI infrastructure companies built around 'distributed LLM training and inference acceleration,' headquartered in Beijing and explicitly hiring interns, and it strongly fits Teodor's math competition, signal processing, C++/Python, and edge AI inference interests.",
     "sources": [
       "https://www.luchentech.com/",
       "https://www.luchentech.com/join",
@@ -91,23 +121,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "ModelBest",
     "name_zh": "面壁智能（北京面壁智能科技股份有限公司）",
-    "city": "北京（总部，海淀区清华科技园）",
+    "city": "Beijing (HQ, Haidian District, Tsinghua Science Park)",
     "founded_year": "2022",
-    "category": "大模型与推理（高效端侧/边缘小模型）",
+    "category": "LLMs & Inference (efficient on-device/edge small models)",
     "founders": [
-      { "name": "刘知远 (Zhiyuan Liu)", "title": "联合创始人、首席科学家（清华计算机系长聘教授）", "contact": "未公开", "contact_note": "招聘邮箱 career@modelbest.cn（官网公开）" },
-      { "name": "李大海 (Dahai Li)", "title": "联合创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "career@modelbest.cn（官网公开）" },
-      { "name": "曾国洋 (Guoyang Zeng)", "title": "联合创始人、CTO（NOI 金牌、清华计算机系）", "contact": "未公开", "contact_note": "career@modelbest.cn（官网公开）" }
+      {
+        "name": "刘知远 (Zhiyuan Liu)",
+        "title": "Co-founder, Chief Scientist (tenured professor in Tsinghua's Department of Computer Science)",
+        "contact": "未公开",
+        "contact_note": "Recruiting email career@modelbest.cn (public on the website)"
+      },
+      {
+        "name": "李大海 (Dahai Li)",
+        "title": "Co-founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "career@modelbest.cn (public on the website)"
+      },
+      {
+        "name": "曾国洋 (Guoyang Zeng)",
+        "title": "Co-founder, CTO (NOI gold medalist, Tsinghua Department of Computer Science)",
+        "contact": "未公开",
+        "contact_note": "career@modelbest.cn (public on the website)"
+      }
     ],
-    "goal": "以「智周万物」为愿景，专注高效端侧大模型（MiniCPM 系列）的全栈研发、产业应用与开源生态，让大模型跑进手机、汽车、IoT、机器人等终端。",
-    "alignment": "面壁智能的核心方向——高效端侧小模型与边缘 AI 推理，正好落在 Teodor 的研究与兴趣交叉点：公司专注让大模型在手机、汽车、IoT、机器人等资源受限终端上低延迟低功耗运行，与 Teodor「用 AI/ML 改进信号处理、并在小型设备上低延迟低功耗推理」的目标高度一致。他的电气工程背景（电路板设计、Arduino、电路仿真、SDR、噪声滤波）对口面壁端侧智能硬件（松果派 Pinea、AI Box、EdgeClaw Box）落地对软硬结合人才的需求；数奥 4 金的竞赛功底与 C++/Python 契合模型量化、压缩、推理优化（CPM.cu、BitCPM 三值化、密度定律）。CTO 曾国洋本人即 NOI 金牌出身，与导师 Gene Wen 的清华 AI 推理背景同源。",
+    "goal": "With the vision of 'intelligence everywhere,' focus on the full-stack research, industrial application, and open-source ecosystem of efficient on-device LLMs (the MiniCPM series), bringing large models into phones, cars, IoT, robots, and other end devices.",
+    "alignment": "ModelBest's core direction — efficient on-device small models and edge AI inference — sits exactly at the intersection of Teodor's research and interests: the company focuses on running large models with low latency and low power on resource-constrained devices such as phones, cars, IoT, and robots, which is highly consistent with Teodor's goal of 'using AI/ML to improve signal processing and run inference on small devices with low latency and low power.' His electrical engineering background (circuit board design, Arduino, circuit simulation, SDR, noise filtering) matches the need for combined software-hardware talent in ModelBest's on-device smart hardware (Songguo Pinea, AI Box, EdgeClaw Box); his competitive math (four math Olympiad gold medals) and C++/Python fit model quantization, compression, and inference optimization (CPM.cu, BitCPM ternarization, the density law). CTO Guoyang Zeng is himself an NOI gold medalist, sharing the same Tsinghua AI-inference lineage as advisor Gene Wen.",
     "fit_reasons": [
-      "方向高度契合：面壁专注高效端侧小模型（MiniCPM）与边缘 AI 推理，正对 Teodor『小型设备上低延迟低功耗运行 AI 推理』的研究兴趣",
-      "硬件+算法复合背景对口：松果派 Pinea、AI Box 等端侧硬件落地需要电路/嵌入式（Arduino、SDR）与算法结合的人才",
-      "数学与底层系统能力受重视：模型量化/压缩/推理优化（CPM.cu、BitCPM）偏数学与 C++/Python，契合数学金牌与竞赛编程背景",
-      "清华系学术脉络相通：CTO 曾国洋为 NOI 金牌 + 清华计算机，与导师 Gene Wen 的清华 AI 推理背景同源，易获前沿指导"
+      "Strong direction fit: ModelBest focuses on efficient on-device small models (MiniCPM) and edge AI inference, exactly matching Teodor's research interest in 'running AI inference on small devices with low latency and low power'",
+      "Combined hardware + algorithm background: landing on-device hardware such as Songguo Pinea and AI Box needs talent combining circuits/embedded systems (Arduino, SDR) with algorithms",
+      "Math and low-level systems skills are valued: model quantization/compression/inference optimization (CPM.cu, BitCPM) lean on math and C++/Python, fitting a math gold medal and competitive programming background",
+      "Shared Tsinghua academic lineage: CTO Guoyang Zeng is an NOI gold medalist from Tsinghua CS, sharing the same origin as advisor Gene Wen's Tsinghua AI-inference background, making it easy to get cutting-edge mentorship"
     ],
-    "reasoning": "面壁智能是端侧大模型/边缘 AI 推理方向的头部独角兽（清华系，估值超 200 亿并已启动 A 股 IPO），MiniCPM「小钢炮」正是 Teodor 兴趣所在的「小模型 + 边缘推理」赛道，总部在北京清华科技园并公开招实习生。",
+    "reasoning": "ModelBest is a leading unicorn in on-device LLMs and edge AI inference (Tsinghua-affiliated, valued at over RMB 20 billion with an A-share IPO underway); MiniCPM, the 'small cannon,' is exactly the 'small models + edge inference' track Teodor is interested in, and its HQ in Tsinghua Science Park in Beijing openly hires interns.",
     "sources": [
       "https://modelbest.cn",
       "https://modelbest.cn/baike",
@@ -117,23 +162,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Horizon Robotics",
     "name_zh": "地平线（北京地平线机器人技术研发有限公司）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2015",
-    "category": "边缘 AI 芯片 / 智能驾驶计算方案",
+    "category": "Edge AI Chips / Intelligent Driving Computing Solutions",
     "founders": [
-      { "name": "余凯 (Kai Yu)", "title": "创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "公司简历投递邮箱 dream@horizon.auto（官网 careers 页）及招聘公众号「地平线招聘」" },
-      { "name": "黄畅 (Chang Huang)", "title": "联合创始人、CTO、执行董事", "contact": "未公开", "contact_note": "职务见港交所招股书披露" },
-      { "name": "陶斐雯 (Feiwen Tao)", "title": "联合创始人、前 COO", "contact": "未公开", "contact_note": "见港交所中期报告披露" }
+      {
+        "name": "余凯 (Kai Yu)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Company resume submission email dream@horizon.auto (from the website's careers page) and the recruiting WeChat account 'Horizon Recruitment'"
+      },
+      {
+        "name": "黄畅 (Chang Huang)",
+        "title": "Co-founder, CTO, Executive Director",
+        "contact": "未公开",
+        "contact_note": "Role disclosed in the HKEX prospectus"
+      },
+      {
+        "name": "陶斐雯 (Feiwen Tao)",
+        "title": "Co-founder, former COO",
+        "contact": "未公开",
+        "contact_note": "Disclosed in the HKEX interim report"
+      }
     ],
-    "goal": "赋能智能汽车和机器人，让人类生活更安全、更美好——以征程系列边缘 AI 芯片（BPU）为机器人时代提供算力基础设施。",
-    "alignment": "地平线的核心产品（征程系列车载智能计算芯片、HSD 全场景辅助驾驶、舱驾一体及具身智能/机器人推理）与 Teodor 的背景高度契合：他的电气与系统工程训练（电路板设计、Arduino 时序电路、电路仿真）直接对应地平线芯片-硬件-算法协同落地需求；SDR 接收机项目涉及的信号处理、数学建模与噪声滤波，正是地平线感知/信号处理链的关键能力；他研究「AI/ML 改进信号处理并在小型设备低延迟低功耗运行」，与地平线「把深度神经网络放进芯片、做机器人时代大脑」的使命一致；数奥 4 金与竞赛级 C++/Python 匹配其算法/软件/推理优化的底层强度。",
+    "goal": "Empower intelligent vehicles and robots to make human life safer and better — providing the computing infrastructure for the robot era with the Journey series of edge AI chips (BPU).",
+    "alignment": "Horizon Robotics' core products (the Journey series of automotive intelligent computing chips, HSD full-scenario assisted driving, cockpit-driving integration, and embodied intelligence/robot inference) align strongly with Teodor's background: his electrical and systems engineering training (circuit board design, Arduino sequential circuits, circuit simulation) maps directly to Horizon's chip-hardware-algorithm co-deployment needs; the signal processing, mathematical modeling, and noise filtering involved in his SDR receiver project are exactly the key capabilities in Horizon's perception/signal-processing chain; his research on 'using AI/ML to improve signal processing and run on small devices with low latency and low power' matches Horizon's mission of 'putting deep neural networks into chips to become the brain of the robot era'; and his four math Olympiad gold medals and competition-level C++/Python match the low-level strength needed for its algorithms/software/inference optimization.",
     "fit_reasons": [
-      "边缘 AI 推理正是地平线主业：征程系列 BPU 把深度神经网络部署到车端/机器人端，契合其低延迟低功耗推理方向",
-      "信号处理 + 硬件背景对口：SDR 接收机、电路板设计与制造、Arduino 时序电路经验匹配芯片-算法-硬件协同岗位",
-      "强数学与编程基础：数奥 4 金与竞赛级 C++/Python 可胜任算法、推理优化、工具链类实习",
-      "公司北京设研发中心并开放面向本硕博的日常实习（城市含北京）"
+      "Edge AI inference is Horizon's core business: the Journey series BPU deploys deep neural networks to vehicles/robots, fitting the low-latency, low-power inference direction",
+      "Signal processing + hardware background fit: SDR receivers, circuit board design and manufacturing, and Arduino sequential circuit experience match chip-algorithm-hardware co-design roles",
+      "Strong math and programming foundation: four math Olympiad gold medals and competition-level C++/Python can handle internships in algorithms, inference optimization, and toolchains",
+      "The company has an R&D center in Beijing and opens year-round internships for undergraduates, master's, and PhD students (including in Beijing)"
     ],
-    "reasoning": "地平线是中国市场领先的边缘 AI 芯片与智能驾驶计算方案公司，核心业务与 Teodor 的「边缘 AI 推理 + 信号处理 + 硬件」兴趣完全同向，北京总部提供与清华相关导师网络契合的实习机会。",
+    "reasoning": "Horizon Robotics is China's market-leading edge AI chip and intelligent driving computing solutions company; its core business runs in exactly the same direction as Teodor's 'edge AI inference + signal processing + hardware' interests, and its Beijing HQ offers internships aligned with its Tsinghua-related advisor network.",
     "sources": [
       "https://www.horizon.auto/about",
       "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1024/11413066/sehk24100801099.pdf",
@@ -143,22 +203,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Cambricon Technologies Corporation Limited",
     "name_zh": "寒武纪（中科寒武纪科技股份有限公司）",
-    "city": "北京（总部，海淀区知春路）",
+    "city": "Beijing (HQ, Zhichun Road, Haidian District)",
     "founded_year": "2016",
-    "category": "AI 芯片（云边端一体、训练推理融合）",
+    "category": "AI Chips (unified cloud-edge-end, fused training and inference)",
     "founders": [
-      { "name": "陈天石 (Chen Tianshi)", "title": "联合创始人、CEO（董事长/法定代表人）", "contact": "未公开", "contact_note": "校园招聘邮箱 campus@cambricon.com（官网公开）或官方公众号" },
-      { "name": "陈云霁 (Chen Yunji)", "title": "联合创始人、首席科学家（中科院计算所研究员）", "contact": "未公开", "contact_note": "个人联系方式未公开，可经官网联系" }
+      {
+        "name": "陈天石 (Chen Tianshi)",
+        "title": "Co-founder, CEO (Chairman / legal representative)",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting email campus@cambricon.com (public on the website) or the official WeChat account"
+      },
+      {
+        "name": "陈云霁 (Chen Yunji)",
+        "title": "Co-founder, Chief Scientist (researcher at the Institute of Computing Technology, Chinese Academy of Sciences)",
+        "contact": "未公开",
+        "contact_note": "Personal contact not public; reachable via the official website"
+      }
     ],
-    "goal": "让机器更好地理解和服务人类，成为持续创新的智能时代领导者。",
-    "alignment": "寒武纪专注 AI 核心处理器芯片（MLU），覆盖云、边、端三端且强调训练推理融合与边缘端低功耗推理，与 Teodor「AI/ML 改进信号处理、在小型设备低延迟低功耗做边缘 AI 推理」的研究方向高度一致；其边缘端思元 220/270 芯片、软件栈（NeuWare、MagicMind）与底层算子优化需要扎实的 C++/Python 工程能力与数学建模功底，正契合他竞赛级 C++/Python、电路板设计/仿真与 4 枚国家数学奥赛金牌背景。",
+    "goal": "Help machines better understand and serve humanity, and become a continuously innovating leader in the intelligent era.",
+    "alignment": "Cambricon focuses on core AI processor chips (MLU), covering cloud, edge, and end devices while emphasizing fused training and inference and low-power edge inference, which is highly consistent with Teodor's research direction of 'using AI/ML to improve signal processing and running low-latency, low-power edge AI inference on small devices.' Its edge Siyuan 220/270 chips, software stack (NeuWare, MagicMind), and low-level operator optimization require solid C++/Python engineering and mathematical modeling, matching his competition-level C++/Python, circuit board design/simulation, and four national math Olympiad gold medals.",
     "fit_reasons": [
-      "研究方向精准契合：云边端一体、训练推理融合，边缘端思元 220/270 强调低功耗低延迟推理，对应『边缘 AI 推理 + 信号处理』方向",
-      "技术栈匹配：编译器、算子优化与软件栈大量使用 C++/Python，与竞赛编程和数学建模能力高度匹配",
-      "硬件背景加分：公司做芯片+板卡+系统，需要电路设计与仿真、信号处理理解，SDR 项目是独特优势",
-      "数学功底契合底层研发：AI 芯片的量化、算子与推理优化强依赖数学，4 枚国家数学奥赛金牌是硬核加分项"
+      "Precise research fit: unified cloud-edge-end and fused training/inference, with the edge Siyuan 220/270 emphasizing low-power, low-latency inference, matching the 'edge AI inference + signal processing' direction",
+      "Tech-stack match: compilers, operator optimization, and the software stack make heavy use of C++/Python, closely matching competitive programming and mathematical modeling skills",
+      "Hardware background is a plus: the company builds chips + boards + systems, requiring circuit design and simulation and signal processing understanding, where the SDR project is a distinctive advantage",
+      "Math skills fit low-level R&D: quantization, operators, and inference optimization for AI chips depend heavily on math, and four national math Olympiad gold medals are a hard-core plus"
     ],
-    "reasoning": "寒武纪是中国最具代表性的国产 AI 芯片龙头，在北京海淀总部设大型研发中心，对边缘 AI 推理与底层软件/算子研发需求旺盛，正契合 Teodor 信号处理 + 边缘推理 + 数学/硬件的复合背景。",
+    "reasoning": "Cambricon is China's most representative domestic AI chip leader, with a large R&D center at its Haidian, Beijing HQ and strong demand for edge AI inference and low-level software/operator development, fitting Teodor's combined signal processing + edge inference + math/hardware background.",
     "sources": [
       "https://www.cambricon.com/",
       "https://stcn.com/article/detail/3675033.html",
@@ -168,22 +238,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Moore Threads Technology Co., Ltd.",
     "name_zh": "摩尔线程智能科技（北京）股份有限公司",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2020",
-    "category": "全功能 GPU 与 AI 算力/推理基础设施",
+    "category": "Full-Feature GPU and AI Compute/Inference Infrastructure",
     "founders": [
-      { "name": "张建中 (James Zhang)", "title": "创始人、董事长兼 CEO（前英伟达全球副总裁、中国区总经理）", "contact": "未公开", "contact_note": "招聘邮箱 hr@mthreads.com（官网『联系我们』页）" },
-      { "name": "张钰勃", "title": "联合创始人、董事、副总经理（主导 GPU 芯片研发）", "contact": "未公开", "contact_note": "联合创始人身份见证券时报报道" }
+      {
+        "name": "张建中 (James Zhang)",
+        "title": "Founder, Chairman & CEO (former NVIDIA Global VP and General Manager of NVIDIA China)",
+        "contact": "未公开",
+        "contact_note": "Recruiting email hr@mthreads.com (on the website's 'Contact Us' page)"
+      },
+      {
+        "name": "张钰勃",
+        "title": "Co-founder, Director, Deputy General Manager (leading GPU chip R&D)",
+        "contact": "未公开",
+        "contact_note": "Co-founder status per Securities Times reporting"
+      }
     ],
-    "goal": "以自研全功能 GPU（MUSA 统一系统架构）为核心，提供计算加速基础设施与一站式解决方案，「为美好世界加速」，成为国际竞争力的全功能 GPU 领军企业。",
-    "alignment": "摩尔线程的「云边端全栈」全功能 GPU 路线与 Teodor 的背景高度契合：其电路设计、Arduino 时序电路、电路板制造与仿真、实验室调试能力，直接对应 GPU 架构/系统与边缘芯片研发岗位所需的硬件与信号链功底；SDR 接收机项目（噪声滤波、数学建模）与信号处理研究方向，和公司「AI 推理 + 边缘计算/具身智能」方案相衔接；数奥 4 金的算法功底与 C++/Python 竞赛编程，正好用于 MUSA SDK、PyTorch 推理优化与算子/模型部署；其「低延迟低功耗边缘 AI 推理」兴趣正是公司 AI 推理套件与边缘芯片持续投入的方向。",
+    "goal": "Centered on its self-developed full-feature GPU (the MUSA unified system architecture), provide computing-acceleration infrastructure and one-stop solutions to 'accelerate toward a better world' and become an internationally competitive leader in full-feature GPUs.",
+    "alignment": "Moore Threads' 'cloud-edge-end full stack' full-feature GPU roadmap aligns strongly with Teodor's background: his circuit design, Arduino sequential circuits, circuit board fabrication and simulation, and lab debugging skills map directly to the hardware and signal-chain fundamentals needed for GPU architecture/systems and edge chip R&D roles; his SDR receiver project (noise filtering, mathematical modeling) and signal processing research connect with the company's 'AI inference + edge computing/embodied intelligence' solutions; his algorithmic strength from four math Olympiad gold medals and competitive C++/Python fit MUSA SDK, PyTorch inference optimization, and operator/model deployment; and his interest in 'low-latency, low-power edge AI inference' is exactly the direction of the company's ongoing investment in AI inference kits and edge chips.",
     "fit_reasons": [
-      "信号处理与硬件功底契合芯片架构/系统岗：SDR 的电路板设计、时序电路、噪声滤波与电路仿真，正是 GPU 架构与边缘芯片研发需要的能力",
-      "数学竞赛 + C++/Python 契合算法与推理软件栈：可用于 MUSA SDK、PyTorch 推理优化与算子/模型部署",
-      "边缘 AI 推理兴趣契合公司方向：对应摩尔线程 AI 推理套件与具身智能/边缘计算解决方案",
-      "北京总部 + 高速扩张期：2025 年登陆科创板、2026 上半年营收同比 +147%，硬件/软件/算法实习生需求旺盛"
+      "Signal processing and hardware skills fit chip architecture/systems roles: circuit board design, sequential circuits, noise filtering, and circuit simulation from the SDR work are exactly the capabilities GPU architecture and edge chip R&D need",
+      "Math competition + C++/Python fit the algorithm and inference software stack: usable for MUSA SDK, PyTorch inference optimization, and operator/model deployment",
+      "Edge AI inference interest fits the company's direction: matching Moore Threads' AI inference kit and embodied intelligence/edge computing solutions",
+      "Beijing HQ + rapid expansion: listed on the STAR Market in 2025 with H1 2026 revenue up 147% year-over-year, driving strong demand for hardware/software/algorithm interns"
     ],
-    "reasoning": "摩尔线程是国内稀缺的全功能 GPU 公司，总部在北京、正处 AI 算力高速扩张期，其「云边端全栈 + 边缘 AI 推理」布局与 Teodor 的信号处理、数学竞赛与低功耗边缘推理背景高度契合。",
+    "reasoning": "Moore Threads is a rare domestic full-feature GPU company headquartered in Beijing and in a period of rapid AI-compute expansion; its 'cloud-edge-end full stack + edge AI inference' positioning fits Teodor's signal processing, math competition, and low-power edge inference background well.",
     "sources": [
       "https://mthreads.com/about",
       "https://paper.cnstock.com/html/2025-11/24/content_2149301.htm",
@@ -193,23 +273,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Kunlunxin (Beijing) Technology Co., Ltd.",
     "name_zh": "昆仑芯（北京）科技股份有限公司",
-    "city": "北京（总部）",
+    "city": "Beijing (HQ)",
     "founded_year": "2011（2021 年从百度独立运营）",
-    "category": "AI 推理基础设施（通用 AI 芯片 / 云端训练+推理）",
+    "category": "AI Inference Infrastructure (general-purpose AI chips / cloud training + inference)",
     "founders": [
-      { "name": "欧阳剑", "title": "创始人、CEO、法定代表人（原百度芯片首席架构师）", "contact": "未公开", "contact_note": "业务邮箱 marketing@kunlunxin.com（官网公开）" },
-      { "name": "侯震宇", "title": "董事长", "contact": "未公开", "contact_note": "个人联系方式未公开" },
-      { "name": "李彦宏", "title": "实际控制人（百度创始人）", "contact": "未公开", "contact_note": "百度持股 57.67%" }
+      {
+        "name": "欧阳剑",
+        "title": "Founder, CEO, legal representative (former Baidu chief chip architect)",
+        "contact": "未公开",
+        "contact_note": "Business email marketing@kunlunxin.com (public on the website)"
+      },
+      {
+        "name": "侯震宇",
+        "title": "Chairman",
+        "contact": "未公开",
+        "contact_note": "Personal contact not public"
+      },
+      {
+        "name": "李彦宏",
+        "title": "Actual controller (Baidu founder)",
+        "contact": "未公开",
+        "contact_note": "Baidu holds a 57.67% stake"
+      }
     ],
-    "goal": "让计算更智能：打造具备强大通用性、易用性与高性能的通用 AI 芯片，覆盖从云端训练到推理的全场景 AI 算力。",
-    "alignment": "昆仑芯是国内最早布局 AI 加速计算的通用 AI 芯片厂商（百度控股），正处科创板 IPO 辅导期，业务重心之一是推理（大模型推理、推理引擎与模型部署）。Teodor 的电气工程背景（电路板设计与制造、Arduino 时序电路、电路仿真、实验室调试）可直接对接其硬件研发岗（数字 IC 设计/验证/后端、DFT、芯片硅后验证、驱动开发）；SDR 项目与「AI/ML 改进信号处理、低延迟低功耗边缘推理」研究正好落在其推理芯片核心场景；数奥 4 金与 C++/Python 匹配其算法、AI Infra/推理框架、算子优化、编译器等岗位。昆仑芯「潜星计划」明确面向 2027 届及以后在校生（含大二）。",
+    "goal": "Make computing smarter: build general-purpose AI chips with strong versatility, ease of use, and high performance, covering full-scenario AI compute from cloud training to inference.",
+    "alignment": "Kunlunxin is one of China's earliest general-purpose AI chip vendors in AI-accelerated computing (controlled by Baidu), currently in STAR Market IPO counseling, with inference (LLM inference, inference engines, and model deployment) as a business focus. Teodor's electrical engineering background (circuit board design and manufacturing, Arduino sequential circuits, circuit simulation, lab debugging) maps directly onto its hardware R&D roles (digital IC design/verification/back-end, DFT, post-silicon validation, driver development); his SDR project and research on 'AI/ML-improved signal processing and low-latency, low-power edge inference' land squarely in its core inference-chip scenarios; and his four math Olympiad gold medals and C++/Python fit its algorithm, AI-infra/inference-framework, operator-optimization, and compiler roles. Kunlunxin's 'Qianxing Program' explicitly targets current students in the class of 2027 and later (including sophomores).",
     "fit_reasons": [
-      "硬件研发对口：数字 IC 设计/验证/后端、芯片硅后验证、驱动开发等岗位需要电路板设计、时序、仿真与调试能力，直接匹配 EE 与 Arduino/电路技能",
-      "推理方向契合：重点投入大模型推理、推理引擎与模型部署，与边缘 AI 低延迟低功耗推理方向一致",
-      "强数学与编程背景：算法、算子优化、AI Infra、编译器等岗看重竞赛数学与 C++/Python，4 枚奥赛金牌是显著加分项",
-      "2027 暑期实习窗口：官方「潜星计划」面向 2027 届及以后学生，北京+上海双地点，匹配大二背景"
+      "Hardware R&D fit: digital IC design/verification/back-end, post-silicon validation, driver development, and similar roles require circuit board design, timing, simulation, and debugging — directly matching EE and Arduino/circuit skills",
+      "Inference direction fit: heavy investment in LLM inference, inference engines, and model deployment, consistent with the low-latency, low-power edge AI inference direction",
+      "Strong math and programming background: algorithm, operator-optimization, AI-infra, and compiler roles value competitive math and C++/Python, and four Olympiad gold medals are a notable plus",
+      "Summer-2027 internship window: the official 'Qianxing Program' targets students in the class of 2027 and later, in both Beijing and Shanghai, matching a sophomore background"
     ],
-    "reasoning": "昆仑芯是百度系国产 AI 芯片头部公司，正处快速扩张与 IPO 冲刺期，2027 暑期大量开放推理/芯片软硬件岗位，与 Teodor 的硬件+信号处理+边缘 AI 推理复合背景高度匹配。",
+    "reasoning": "Kunlunxin is a leading Baidu-affiliated domestic AI chip company in a period of rapid expansion and IPO sprint, opening many inference and chip software/hardware roles for summer 2027, and it matches Teodor's combined hardware + signal processing + edge AI inference background well.",
     "sources": [
       "https://www.kunlunxin.com/",
       "https://kunlunxin1.zhiye.com/",
@@ -219,23 +314,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Tsing Micro",
     "name_zh": "清微智能（北京清微智能科技股份有限公司）",
-    "city": "北京（总部，中关村）",
+    "city": "Beijing (HQ, Zhongguancun)",
     "founded_year": "2018",
-    "category": "边缘 AI 芯片 / 可重构计算（CGRA/RPU）",
+    "category": "Edge AI Chips / Reconfigurable Computing (CGRA/RPU)",
     "founders": [
-      { "name": "王博 (Wang Bo)", "title": "创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "校招邮箱 wangyaxin@tsingmicro.com / 校招平台 tsingmicro.zhiye.com/campus" },
-      { "name": "尹首一 (Yin Shouyi)", "title": "联合创始人、首席科学家（清华集成电路学院院长、IEEE Fellow）", "contact": "未公开", "contact_note": "清华集成电路学院官网有教师主页" },
-      { "name": "欧阳鹏 (Ouyang Peng)", "title": "联合创始人、CTO、Thinker 芯片主架构师", "contact": "未公开", "contact_note": "个人联系方式未公开" }
+      {
+        "name": "王博 (Wang Bo)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting email wangyaxin@tsingmicro.com / campus recruiting platform tsingmicro.zhiye.com/campus"
+      },
+      {
+        "name": "尹首一 (Yin Shouyi)",
+        "title": "Co-founder, Chief Scientist (Dean of Tsinghua's School of Integrated Circuits, IEEE Fellow)",
+        "contact": "未公开",
+        "contact_note": "Faculty homepage on the Tsinghua School of Integrated Circuits website"
+      },
+      {
+        "name": "欧阳鹏 (Ouyang Peng)",
+        "title": "Co-founder, CTO, chief architect of the Thinker chip",
+        "contact": "未公开",
+        "contact_note": "Personal contact not public"
+      }
     ],
-    "goal": "打造「CGRA+」可重构通用计算生态，让可重构 AI 芯片进入每一个计算节点，成为「非 GPU」新型架构 AI 芯片的领导者。",
-    "alignment": "清微智能做可重构（CGRA/RPU）边缘到云端 AI 芯片与软件栈，技术主线恰好是「用架构创新把 AI 推理做到高能效、低功耗、低延迟」，与 Teodor 正在研究的方向（AI/ML 改进音频/无线电/传感器信号处理，并评估能否在小型设备低延迟低功耗运行）高度重合。他的电路板设计与制造、SDR 接收机（Arduino 时序电路、数学建模、噪声滤波）和实验室调试经验，可直接用于芯片板级验证、系统集成与底层固件调试；数奥 4 金加 C++/Python 竞赛编程，对应清微在招的推理框架开发、算子优化、数学建模类岗位。公司清华系背景与其导师 Gene Wen 的清华 AI 推理研究经历同源。",
+    "goal": "Build the 'CGRA+' reconfigurable general-purpose computing ecosystem, bring reconfigurable AI chips into every computing node, and become the leader of 'non-GPU' novel-architecture AI chips.",
+    "alignment": "Tsing Micro builds reconfigurable (CGRA/RPU) edge-to-cloud AI chips and software stacks; its technical main line is exactly 'using architectural innovation to make AI inference highly energy-efficient, low-power, and low-latency,' which overlaps strongly with the direction Teodor is researching (using AI/ML to improve audio/radio/sensor signal processing and evaluating whether it can run with low latency and low power on small devices). His circuit board design and manufacturing, SDR receiver work (Arduino sequential circuits, mathematical modeling, noise filtering), and lab debugging experience can be applied directly to board-level chip validation, system integration, and low-level firmware debugging; his four math Olympiad gold medals plus competitive C++/Python map to Tsing Micro's open roles in inference framework development, operator optimization, and mathematical modeling. The company's Tsinghua lineage shares the same origin as his advisor Gene Wen's Tsinghua AI-inference research.",
     "fit_reasons": [
-      "边缘 AI + 可重构推理主线：专注高能效低功耗可重构 AI 芯片，契合『AI 改进信号处理、小型设备低延迟低功耗边缘推理』方向",
-      "硬件工程能力对口：电路板设计制造、SDR（Arduino 时序电路、噪声滤波）与调试经验，契合芯片板级验证、系统集成需求",
-      "强数学与算法背景：数奥 4 金 + C++/Python 竞赛编程，满足推理框架开发、算子优化与数学建模岗位要求",
-      "清华系背景同源：首席科学家尹首一为清华集成电路学院院长，与导师 Gene Wen 的清华研究经历同源"
+      "Edge AI + reconfigurable inference main line: focuses on energy-efficient, low-power reconfigurable AI chips, fitting the 'AI-improved signal processing and low-latency, low-power edge inference on small devices' direction",
+      "Hardware engineering fit: circuit board design/manufacturing, SDR (Arduino sequential circuits, noise filtering), and debugging experience match chip board-level validation and system integration needs",
+      "Strong math and algorithm background: four math Olympiad gold medals + competitive C++/Python satisfy the requirements for inference framework development, operator optimization, and mathematical modeling roles",
+      "Shared Tsinghua lineage: Chief Scientist Yin Shouyi is the Dean of Tsinghua's School of Integrated Circuits, sharing the same origin as advisor Gene Wen's Tsinghua research"
     ],
-    "reasoning": "清微智能是全球最早实现可重构计算芯片大规模商用的企业，2025 年底完成超 20 亿元 C 轮融资并启动 IPO 辅导，正处边缘 AI 与大模型适配扩张期；其「边缘 AI + 推理」主线与 Teodor 的电气工程、信号处理、数学竞赛复合背景高度重合。",
+    "reasoning": "Tsing Micro is the world's first company to commercialize reconfigurable computing chips at scale, closing a C round of over RMB 2 billion in late 2025 and starting IPO counseling, and it is in an expansion phase for edge AI and LLM adaptation; its 'edge AI + inference' main line overlaps strongly with Teodor's combined electrical engineering, signal processing, and math competition background.",
     "sources": [
       "https://www.tsingmicro.com/",
       "https://www.ee.tsinghua.edu.cn/info/1076/4919.htm",
@@ -245,22 +355,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "VirtAI Tech",
     "name_zh": "趋动科技（北京趋动科技有限公司）",
-    "city": "北京（总部，海淀区中关村东升科技园）",
+    "city": "Beijing (HQ, Zhongguancun Dongsheng Science Park, Haidian District)",
     "founded_year": "2019",
-    "category": "AI 推理基础设施（GPU 虚拟化与算力池化）",
+    "category": "AI Inference Infrastructure (GPU virtualization and compute pooling)",
     "founders": [
-      { "name": "王鲲（Wang Kun）", "title": "创始人兼 CEO", "contact": "wangkun@virtaitech.com（企业年报公示邮箱）", "contact_note": "来源：天眼查 2025 年报公示邮箱；官网商务邮箱 BD@virtaitech.com、招聘邮箱 HR@virtaitech.com" },
-      { "name": "陈飞（Chen Fei）", "title": "联合创始人兼 CTO", "contact": "未公开", "contact_note": "可通过招聘邮箱 HR@virtaitech.com 联系" }
+      {
+        "name": "王鲲（Wang Kun）",
+        "title": "Founder & CEO",
+        "contact": "wangkun@virtaitech.com（企业年报公示邮箱）",
+        "contact_note": "Source: email published in Tianyancha's 2025 annual report; website business email BD@virtaitech.com and recruiting email HR@virtaitech.com"
+      },
+      {
+        "name": "陈飞（Chen Fei）",
+        "title": "Co-founder & CTO",
+        "contact": "未公开",
+        "contact_note": "Reachable via the recruiting email HR@virtaitech.com"
+      }
     ],
-    "goal": "让计算更简单：成为「GPU 生态之上的 VMware」，通过软件定义 AI 算力（GPU 虚拟化与算力池化）帮企业提升 AI 资源利用率、降低 TCO。",
-    "alignment": "趋动科技聚焦 GPU 虚拟化与 AI 算力池化这一「系统软件 + 性能优化」赛道，研发岗（系统开发、CUDA 性能优化、高性能 RPC）大量依赖 C/C++、算法与计算机体系结构能力。Teodor 的数奥 4 金与竞赛级 C++ 功底正对应底层系统与性能优化的核心要求；电气工程专业、Arduino/电路板设计与 SDR 项目赋予其硬件与系统底层直觉，有助于理解 GPU、驱动与算力调度；他「AI/ML 改进信号处理、边缘端低延迟低功耗推理」的研究方向，与趋动「支持 AI 算力池化的边缘计算方案」直接呼应。",
+    "goal": "Make computing simpler: become 'the VMware of the GPU ecosystem' by using software-defined AI compute (GPU virtualization and compute pooling) to help enterprises improve AI resource utilization and lower TCO.",
+    "alignment": "VirtAI Tech focuses on GPU virtualization and AI compute pooling, a 'systems software + performance optimization' track, where R&D roles (systems development, CUDA performance optimization, high-performance RPC) rely heavily on C/C++, algorithms, and computer architecture. Teodor's four math Olympiad gold medals and competition-level C++ map directly to the core requirements of low-level systems and performance optimization; his EE major, Arduino/circuit board design, and SDR project give him hardware and systems intuition that helps with understanding GPUs, drivers, and compute scheduling; and his research direction of 'AI/ML-improved signal processing and low-latency, low-power edge inference' echoes VirtAI's 'edge computing solutions that support AI compute pooling.'",
     "fit_reasons": [
-      "系统级研发（CUDA、GPU 虚拟化、高性能 RPC）高度看重 C/C++ 与算法，竞赛编程 C++ 与数奥 4 金正是核心要求",
-      "GPU 虚拟化/算力池化属底层系统与体系结构方向，与电气工程、电路板设计与 SDR 硬件背景高度契合",
-      "公司提供『支持 AI 算力池化的边缘计算方案』，直接对应边缘 AI 推理（低延迟低功耗）兴趣",
-      "产品涉及 CUDA 与 AI 推理优化，可将 Python/C++ 与推理知识落地到算力优化工作"
+      "Systems-level R&D (CUDA, GPU virtualization, high-performance RPC) values C/C++ and algorithms highly; competitive C++ and four math Olympiad gold medals are exactly the core requirements",
+      "GPU virtualization/compute pooling is a low-level systems and architecture direction, closely fitting an EE, circuit board design, and SDR hardware background",
+      "The company offers 'edge computing solutions supporting AI compute pooling,' directly matching the edge AI inference (low-latency, low-power) interest",
+      "Its products involve CUDA and AI inference optimization, letting Python/C++ and inference knowledge be applied to compute-optimization work"
     ],
-    "reasoning": "趋动科技是国内 AI 算力池化/GPU 虚拟化细分赛道的领导厂商，北京总部设大量系统开发与性能优化类研发岗，对 C++/算法/体系结构的需求与 Teodor 的数学竞赛、电气工程及边缘 AI 推理兴趣高度吻合。",
+    "reasoning": "VirtAI Tech is a leader in China's AI compute pooling / GPU virtualization niche, with many systems development and performance optimization R&D roles at its Beijing HQ; its demand for C++/algorithms/architecture fits Teodor's math competition, EE, and edge AI inference interests closely.",
     "sources": [
       "https://www.virtaitech.com/en",
       "https://virtaitech.com/company/about",
@@ -270,23 +390,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Zhipu AI (Z.ai)",
     "name_zh": "智谱AI（北京智谱华章科技有限公司）",
-    "city": "北京（总部，海淀区清华科技园）",
+    "city": "Beijing (HQ, Tsinghua Science Park, Haidian District)",
     "founded_year": "2019",
-    "category": "大模型与推理（基础模型 / 通往 AGI）",
+    "category": "Large models & reasoning (foundation models / path to AGI)",
     "founders": [
-      { "name": "唐杰 (Jie Tang)", "title": "创始人、首席科学家（清华大学计算机系教授）", "contact": "未公开", "contact_note": "公开招聘邮箱 talent@zhipuai.cn（清华就业网/招聘公众号公开）" },
-      { "name": "李涓子 (Li Juanzi)", "title": "联合创始人（清华大学教授、知识工程实验室背景）", "contact": "未公开", "contact_note": "招聘邮箱 talent@zhipuai.cn 为公开渠道" },
-      { "name": "张鹏 (Zhang Peng)", "title": "联合创始人、CEO", "contact": "未公开", "contact_note": "招聘邮箱 talent@zhipuai.cn 为公开渠道" }
+      {
+        "name": "唐杰 (Jie Tang)",
+        "title": "Founder & Chief Scientist (Professor, Department of Computer Science, Tsinghua University)",
+        "contact": "未公开",
+        "contact_note": "Public recruiting email talent@zhipuai.cn (published on Tsinghua's career network / recruiting WeChat account)"
+      },
+      {
+        "name": "李涓子 (Li Juanzi)",
+        "title": "Co-founder (Tsinghua University professor; knowledge engineering lab background)",
+        "contact": "未公开",
+        "contact_note": "Recruiting email talent@zhipuai.cn is a public channel"
+      },
+      {
+        "name": "张鹏 (Zhang Peng)",
+        "title": "Co-founder & CEO",
+        "contact": "未公开",
+        "contact_note": "Recruiting email talent@zhipuai.cn is a public channel"
+      }
     ],
-    "goal": "让机器像人一样思考，打造认知智能大模型，通向通用人工智能（AGI）。",
-    "alignment": "智谱AI 自研 GLM 大模型体系并持续强化推理(reasoning)能力，同时布局 GLM-Edge 端侧/边缘推理，与 Teodor 的核心方向高度重合：他在电气工程、信号处理（SDR 的电路板设计、Arduino 时序、数学建模、噪声滤波）上的硬工程底子，加上数奥 4 金的强数学/算法思维与 C++/Python 竞赛编程，正好覆盖大模型推理优化、端侧低延迟低功耗推理、以及用 AI/ML 改进信号处理这条主线。",
+    "goal": "Make machines think like humans by building cognitive-intelligence large models, on the path to artificial general intelligence (AGI).",
+    "alignment": "Zhipu AI develops its in-house GLM large-model family and continuously strengthens reasoning capabilities, while also building out GLM-Edge on-device/edge inference — a close match with Teodor's core direction. His solid engineering foundation in electrical engineering and signal processing (SDR board design, Arduino timing, mathematical modeling, noise filtering), combined with strong math/algorithm thinking from four math Olympiad gold medals and competitive C++/Python programming, covers exactly this main line: large-model inference optimization, on-device low-latency/low-power inference, and using AI/ML to improve signal processing.",
     "fit_reasons": [
-      "强数学与算法背景契合大模型推理/RL 方向：4 枚国家奥数金牌 + 竞赛级 C++/Python，适合推理模型、强化学习、算法优化类实习岗",
-      "边缘 AI 推理兴趣对口 GLM-Edge 端侧技术：公司有明确端侧/边缘部署方向，与小型设备低延迟低功耗推理研究直接相关",
-      "信号处理 + AI/ML 交叉：SDR 与噪声滤波项目契合用大模型/ML 改进信号处理的方向",
-      "北京总部实习地点明确、招聘渠道公开：办公地在海淀清华科技园，官方招聘邮箱 talent@zhipuai.cn"
+      "Strong math & algorithm background fits large-model inference/RL: 4 national math Olympiad golds + competition-level C++/Python suit intern roles in reasoning models, reinforcement learning, and algorithm optimization",
+      "Edge AI inference interest aligns with GLM-Edge on-device technology: the company has a clear on-device/edge deployment direction, directly related to low-latency/low-power inference research on small devices",
+      "Signal processing + AI/ML crossover: SDR and noise-filtering projects fit the direction of using large models/ML to improve signal processing",
+      "Clear Beijing HQ internship location and public recruiting channel: offices in Tsinghua Science Park, Haidian; official recruiting email talent@zhipuai.cn"
     ],
-    "reasoning": "智谱是国内大模型与推理能力的第一梯队公司（港股「大模型第一股」），明确布局端侧/边缘推理，既匹配 Teodor 的 AI 推理兴趣，又提供扎实的工程落地场景。",
+    "reasoning": "Zhipu is a first-tier Chinese company in large models and reasoning capability (the 'first large-model stock' on the Hong Kong exchange), with a clear on-device/edge inference roadmap — matching Teodor's AI inference interest while offering concrete engineering application scenarios.",
     "sources": [
       "https://www.zhipuai.cn",
       "https://www.ncsti.gov.cn/kjdt/yqdy/yqdt/202601/t20260108_234716.html",
@@ -296,23 +431,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Moonshot AI",
     "name_zh": "月之暗面（北京月之暗面科技股份有限公司）",
-    "city": "北京（总部，海淀区知春路）",
+    "city": "Beijing (HQ, Zhichun Road, Haidian District)",
     "founded_year": "2023",
-    "category": "大模型与推理（AGI）",
+    "category": "Large models & reasoning (AGI)",
     "founders": [
-      { "name": "杨植麟 (Yang Zhilin)", "title": "创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "官网 moonshot.ai（页脚 PR 邮箱 globalpr@moonshot.ai）、招聘 careers.kimi.ai" },
-      { "name": "周昕宇 (Zhou Xinyu)", "title": "联合创始人、算法团队负责人", "contact": "未公开", "contact_note": "可经官网 moonshot.ai 或 careers.kimi.ai 联系" },
-      { "name": "吴育昕 (Wu Yuxin)", "title": "联合创始人（跨模态、计算机视觉方向）", "contact": "未公开", "contact_note": "可经官网 moonshot.ai 或 careers.kimi.ai 联系" }
+      {
+        "name": "杨植麟 (Yang Zhilin)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Website moonshot.ai (footer PR email globalpr@moonshot.ai); recruiting at careers.kimi.ai"
+      },
+      {
+        "name": "周昕宇 (Zhou Xinyu)",
+        "title": "Co-founder, Head of the Algorithm Team",
+        "contact": "未公开",
+        "contact_note": "Reachable via moonshot.ai or careers.kimi.ai"
+      },
+      {
+        "name": "吴育昕 (Wu Yuxin)",
+        "title": "Co-founder (cross-modal and computer vision)",
+        "contact": "未公开",
+        "contact_note": "Reachable via moonshot.ai or careers.kimi.ai"
+      }
     ],
-    "goal": "专注攻克 AGI「难而正确」的硬核难题，寻求将能源转化为智能的最优解，最终让 AGI 普惠全世界。",
-    "alignment": "月之暗面以 AGI 大模型与推理为核心，与 Teodor 的画像高度契合：他对 AI 推理的浓厚兴趣直接对接 Kimi 系列复杂推理、长上下文与 Agent 方向；4 枚罗马尼亚数学奥赛金牌与 GPA 3.74 提供算法与理论硬实力；Python/C++ 竞赛编程及 SDR（PCB 设计、Arduino 时序电路、噪声滤波、数学建模）等电气工程+信号处理能力，可支撑模型训练/推理效率优化与边缘 AI 低延迟低功耗推理部署；总部在北京海淀（清华旁），招聘通道开放北京/上海实习与校招岗。",
+    "goal": "Focus on cracking AGI's 'hard but right' problems, seeking the optimal way to convert energy into intelligence, and ultimately making AGI accessible to the whole world.",
+    "alignment": "Moonshot AI centers on AGI large models and reasoning, which closely matches Teodor's profile: his strong interest in AI inference maps directly onto the Kimi series' complex reasoning, long context, and agent directions; four Romanian math Olympiad gold medals and a 3.74 GPA provide algorithmic and theoretical strength; Python/C++ competitive programming plus electrical-engineering and signal-processing skills from SDR (PCB design, Arduino timing circuits, noise filtering, mathematical modeling) can support model training/inference-efficiency optimization and edge AI low-latency/low-power inference deployment. Headquartered in Haidian, Beijing (next to Tsinghua), with recruiting channels open for Beijing/Shanghai internships and campus roles.",
     "fit_reasons": [
-      "研究方向高度契合：聚焦 AGI 大模型与推理（Kimi 主打长上下文、复杂推理与 Agent），正对应 AI 推理兴趣",
-      "数学硬实力受重视：4 枚数学奥赛金牌 + GPA 3.74，契合『底层算法创新、难而正确』的技术路线",
-      "工程与边缘计算技能互补：Python/C++、PCB/Arduino/SDR 信号处理，可与效率优化及端侧低延迟推理部署形成互补",
-      "地点与通道匹配：总部北京海淀（清华旁），常年招募北京/上海实习与校招岗"
+      "Research direction is a strong fit: focused on AGI large models and reasoning (Kimi leads on long context, complex reasoning, and agents), matching the AI inference interest",
+      "Strong math ability is valued: 4 math Olympiad golds + GPA 3.74 fit the 'fundamental algorithmic innovation, hard but right' technical route",
+      "Complementary engineering and edge-computing skills: Python/C++, PCB/Arduino/SDR signal processing complement efficiency optimization and on-device low-latency inference deployment",
+      "Location and channels match: HQ in Haidian, Beijing (next to Tsinghua), with year-round Beijing/Shanghai internship and campus roles"
     ],
-    "reasoning": "月之暗面是中国 AGI 大模型与推理领域头部公司，总部就在目标城市北京，常年招募北京/上海算法与工程实习生，与 Teodor 的数学竞赛背景、信号处理/边缘推理工程能力和 AI 推理兴趣高度重合。",
+    "reasoning": "Moonshot AI is a leading Chinese company in AGI large models and reasoning, headquartered in the target city of Beijing, with year-round Beijing/Shanghai algorithm and engineering intern openings — a strong overlap with Teodor's math-competition background, signal-processing/edge-inference engineering ability, and AI inference interest.",
     "sources": [
       "https://www.moonshot.ai/",
       "https://www.moonshot.ai/about",
@@ -322,22 +472,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Baichuan AI",
     "name_zh": "百川智能（北京百川智能科技有限公司）",
-    "city": "北京（总部，海淀区中关村）",
+    "city": "Beijing (HQ, Zhongguancun, Haidian District)",
     "founded_year": "2023",
-    "category": "大模型与推理（AI 医疗）",
+    "category": "Large models & reasoning (AI healthcare)",
     "founders": [
-      { "name": "王小川", "title": "创始人兼 CEO", "contact": "未公开", "contact_note": "官网 www.baichuan-ai.com 及校招邮箱 campus@baichuan-inc.com" },
-      { "name": "茹立云", "title": "联合创始人", "contact": "未公开", "contact_note": "信息来源为公开报道" }
+      {
+        "name": "王小川",
+        "title": "Founder & CEO",
+        "contact": "未公开",
+        "contact_note": "Website www.baichuan-ai.com and campus recruiting email campus@baichuan-inc.com"
+      },
+      {
+        "name": "茹立云",
+        "title": "Co-founder",
+        "contact": "未公开",
+        "contact_note": "Source: public reporting"
+      }
     ],
-    "goal": "构建中国最优秀的大模型底座，持续探索能理解、推理和行动的 AI 系统，并推动技术在医疗等真实场景创造价值。",
-    "alignment": "Teodor 的电气工程与信号处理背景（SDR 电路板设计、Arduino 时序电路、数学建模与噪声滤波）、4 枚数学奥赛金牌、C++/Python 竞赛编程，恰好落在百川两条技术主线上：一是「能理解、推理和行动的 AI 系统」（推理/推理优化，直接对应 AI inference 兴趣）；二是 All in 医疗后对生理信号、传感器数据的处理与低延迟边缘推理需求，可复用其信号处理与边缘 AI 推理的工程直觉。",
+    "goal": "Build China's best large-model foundation, keep exploring AI systems that can understand, reason, and act, and drive the technology to create value in real scenarios such as healthcare.",
+    "alignment": "Teodor's electrical-engineering and signal-processing background (SDR board design, Arduino timing circuits, mathematical modeling and noise filtering), four math Olympiad gold medals, and C++/Python competitive programming land squarely on Baichuan's two technical lines: first, 'AI systems that can understand, reason, and act' (inference/inference optimization, directly matching the AI inference interest); second, after going all-in on healthcare, the need to process physiological signals and sensor data with low-latency edge inference, where his signal-processing and edge AI inference engineering intuition can be reused.",
     "fit_reasons": [
-      "百川以「能理解、推理和行动的 AI 系统」为核心方向，与 AI 推理（inference/reasoning）研究兴趣高度一致",
-      "All in 医疗：医疗/传感器信号处理与低延迟边缘推理需求，契合 SDR、电路设计、噪声滤波与边缘推理背景",
-      "4 枚国家数学奥赛金牌 + C++/Python 竞赛编程，匹配大模型算法、训练与推理优化岗位",
-      "「源点计划」实习岗面向 2027 及以后毕业在校生，与 2027 暑期实习时间线完全匹配"
+      "Baichuan's core direction — 'AI systems that understand, reason, and act' — aligns closely with the AI inference/reasoning research interest",
+      "All-in on healthcare: healthcare/sensor signal processing and low-latency edge inference needs fit the SDR, circuit design, noise filtering, and edge inference background",
+      "4 national math Olympiad golds + C++/Python competitive programming match large-model algorithm, training, and inference optimization roles",
+      "The 'Origin Program' internships target students graduating in 2027 or later, perfectly matching the summer-2027 internship timeline"
     ],
-    "reasoning": "百川智能是王小川创办的北京大模型独角兽，正转向「理解、推理、行动」的 AI 系统并 All in 医疗，其推理方向与医疗信号场景能同时用上 Teodor 的数学、C++/Python、信号处理和边缘推理背景。",
+    "reasoning": "Baichuan AI is a Beijing large-model unicorn founded by Wang Xiaochuan, now pivoting toward 'understand, reason, act' AI systems and going all-in on healthcare; its reasoning direction and medical-signal scenarios can simultaneously leverage Teodor's math, C++/Python, signal-processing, and edge-inference background.",
     "sources": [
       "https://www.baichuan-ai.com",
       "https://careers.baichuan-inc.com/origin-program",
@@ -347,22 +507,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "01.AI (Lingyi Wanwu)",
     "name_zh": "零一万物（北京）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2023",
-    "category": "大模型与推理（企业级/产业 AI）",
+    "category": "Large models & reasoning (enterprise/industry AI)",
     "founders": [
-      { "name": "李开复 (Kai-Fu Lee)", "title": "创始人兼 CEO", "contact": "https://www.linkedin.com/in/kaifulee/", "contact_note": "公开 LinkedIn 主页；招聘咨询邮箱 talent@01.ai（官网招聘页公开）" },
-      { "name": "马杰 (Jeffrey Ma)", "title": "联合创始人，负责 AI+ 战略业务", "contact": "未公开", "contact_note": "官网『管理团队』页展示，可通过 talent@01.ai 联系" }
+      {
+        "name": "李开复 (Kai-Fu Lee)",
+        "title": "Founder & CEO",
+        "contact": "https://www.linkedin.com/in/kaifulee/",
+        "contact_note": "Public LinkedIn profile; recruiting email talent@01.ai (published on the careers page)"
+      },
+      {
+        "name": "马杰 (Jeffrey Ma)",
+        "title": "Co-founder, leading the AI+ strategy business",
+        "contact": "未公开",
+        "contact_note": "Shown on the 'Management Team' page; reachable via talent@01.ai"
+      }
     ],
-    "goal": "让 AI 真正落地产业、普惠企业与个人——通过企业级 AI 平台、行业智能体及模型训练/推理部署，助力企业数字化转型与创收。",
-    "alignment": "零一万物已从 Yi 大模型转为企业级/产业 AI，业务重心在行业模型训练微调、企业智能体与本地化推理部署。Teodor 的数奥背景 + C++/Python 竞赛编程，匹配其大模型算法、推理优化与评测岗；「用 AI 改进音频/无线电/传感器信号处理」的研究与电气工程 + Arduino/SDR 的软硬件落地能力，契合其模型微调、低延迟低功耗推理部署；边缘 AI 推理兴趣则对应其端侧/本地化推理需求。",
+    "goal": "Bring AI into real industries and make it accessible to enterprises and individuals — through an enterprise AI platform, industry agents, and model training/inference deployment, helping enterprises digitize and grow revenue.",
+    "alignment": "01.AI has shifted from the Yi large model to enterprise/industry AI, focusing on industry-model training and fine-tuning, enterprise agents, and localized inference deployment. Teodor's math-Olympiad background plus C++/Python competitive programming match its large-model algorithm, inference-optimization, and evaluation roles; his research on 'using AI to improve audio/radio/sensor signal processing' and his software-hardware delivery skills in electrical engineering + Arduino/SDR fit model fine-tuning and low-latency/low-power inference deployment; and his edge AI inference interest corresponds to on-device/localized inference needs.",
     "fit_reasons": [
-      "数奥 4 金 + C++/Python 竞赛编程，扎实算法基础匹配大模型算法与推理优化岗位",
-      "AI/ML 改进信号处理的研究方向，契合行业模型训练、微调与推理部署业务",
-      "电气工程 + Arduino/电路板/SDR 的软硬件结合能力，契合『模型+算力+部署』一体化产业落地打法",
-      "边缘 AI 推理（低延迟低功耗）兴趣，对应端侧/本地化模型推理需求"
+      "Math Olympiad 4 golds + C++/Python competitive programming: a solid algorithm foundation matching large-model algorithm and inference-optimization roles",
+      "The research direction of using AI/ML to improve signal processing fits the industry-model training, fine-tuning, and inference-deployment business",
+      "Software-hardware skills in electrical engineering + Arduino/board/SDR fit the integrated 'model + compute + deployment' industry playbook",
+      "Edge AI inference (low-latency, low-power) interest corresponds to on-device/localized model inference needs"
     ],
-    "reasoning": "零一万物是中国头部 AI 独角兽，正从大模型转向企业级/产业 AI，北京设办公室并开放大量实习岗，其模型训练 + 推理 + 部署业务与 Teodor 的数学算法、信号处理与边缘推理背景高度契合。",
+    "reasoning": "01.AI is a leading Chinese AI unicorn pivoting from large models to enterprise/industry AI, with a Beijing office and many open intern roles; its training + inference + deployment business closely fits Teodor's math/algorithms, signal processing, and edge inference background.",
     "sources": [
       "https://www.01.ai/about.html",
       "https://www.lingyiwanwu.com/about.html",
@@ -372,23 +542,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "MiniMax",
     "name_zh": "稀宇科技（上海稀宇科技有限公司）",
-    "city": "总部上海（徐汇区），北京有研发中心（海淀区）",
+    "city": "HQ Shanghai (Xuhui), R&D center in Beijing (Haidian)",
     "founded_year": "2021",
-    "category": "大模型与推理（全模态 AGI）",
+    "category": "Large models & reasoning (omni-modal AGI)",
     "founders": [
-      { "name": "闫俊杰（Junjie Yan）", "title": "创始人兼 CEO（前商汤科技副总裁）", "contact": "未公开", "contact_note": "招聘邮箱 joinus@minimaxi.com（官网 careers 页）或公司 LinkedIn" },
-      { "name": "杨斌（Yang Bin）", "title": "联合创始人 / 技术负责人", "contact": "未公开", "contact_note": "可通过 joinus@minimaxi.com 联系" },
-      { "name": "周彧聪（Zhou Yucong）", "title": "联合创始人 / 法定代表人（算法与训练平台）", "contact": "未公开", "contact_note": "可通过官网 careers 页联系" }
+      {
+        "name": "闫俊杰（Junjie Yan）",
+        "title": "Founder & CEO (former VP at SenseTime)",
+        "contact": "未公开",
+        "contact_note": "Recruiting email joinus@minimaxi.com (careers page) or the company's LinkedIn"
+      },
+      {
+        "name": "杨斌（Yang Bin）",
+        "title": "Co-founder / Technical Lead",
+        "contact": "未公开",
+        "contact_note": "Reachable via joinus@minimaxi.com"
+      },
+      {
+        "name": "周彧聪（Zhou Yucong）",
+        "title": "Co-founder / Legal Representative (algorithms & training platform)",
+        "contact": "未公开",
+        "contact_note": "Reachable via the website careers page"
+      }
     ],
-    "goal": "以「Intelligence with Everyone / 与所有人共创智能」为使命，打造融合视觉、语音、文本与推理的全模态 AGI，践行「Minimize the Cost, Maximize the Intelligence」。",
-    "alignment": "MiniMax 的核心赛道（大语言模型推理与全模态 AGI）恰好落在 Teodor 的兴趣与背景交集上：数奥 4 金与 C++ 竞赛编程，正是模型训练、推理优化与算法工程岗最看重的基础；他对「边缘 AI 低延迟低功耗推理」的兴趣与 MiniMax「以最低成本实现最高智能」的技术路线高度同频；SDR 项目中的信号处理、噪声滤波与电路板设计经验，可迁移到 MiniMax 的语音/音频多模态模型与实时推理系统。北京（海淀区）设研发办公室，2027 届实习招聘地点含北京。",
+    "goal": "With the mission 'Intelligence with Everyone,' build omni-modal AGI fusing vision, speech, text, and reasoning, and practice 'Minimize the Cost, Maximize the Intelligence.'",
+    "alignment": "MiniMax's core track — large language model inference and omni-modal AGI — sits right at the intersection of Teodor's interests and background: math Olympiad 4 golds and C++ competitive programming are exactly the foundation most valued in model-training, inference-optimization, and algorithm-engineering roles; his interest in 'edge AI low-latency/low-power inference' resonates with MiniMax's technical route of 'minimizing cost while maximizing intelligence'; and the signal processing, noise filtering, and board-design experience from his SDR project can transfer to MiniMax's speech/audio multimodal models and real-time inference systems. MiniMax has an R&D office in Beijing (Haidian), and its 2027 internship recruiting includes Beijing.",
     "fit_reasons": [
-      "强数学与算法背景契合：数奥 4 金 + C++ 竞赛编程，正对应大模型推理/训练优化岗核心能力要求",
-      "边缘 AI 推理兴趣同频：强调「以最低成本实现最高智能」，与低延迟低功耗边缘推理方向一致",
-      "信号处理/电路背景可迁移：SDR、噪声滤波与电路设计经验契合语音/音频多模态模型与实时推理系统",
-      "地点与时间匹配：北京海淀区有研发办公室，2027 届实习招聘覆盖北京"
+      "Strong math & algorithm fit: math Olympiad 4 golds + C++ competitive programming match the core requirements of large-model inference/training optimization roles",
+      "Edge AI inference interest is in sync: the emphasis on 'achieving the most intelligence at the lowest cost' aligns with low-latency/low-power edge inference",
+      "Signal-processing/circuit background transfers: SDR, noise filtering, and circuit-design experience fit speech/audio multimodal models and real-time inference systems",
+      "Location and timing match: an R&D office in Beijing Haidian; 2027 internship recruiting covers Beijing"
     ],
-    "reasoning": "MiniMax 是国内大模型与推理赛道头部公司（2026 年港股上市），其全模态 AGI 与低成本高效推理路线和 Teodor 的数学竞赛、C++/Python 及边缘 AI 推理兴趣高度契合，北京有研发办公室并有 2027 届实习生计划。",
+    "reasoning": "MiniMax is a leading Chinese company in large models and reasoning (listed in Hong Kong in 2026); its omni-modal AGI and low-cost, high-efficiency inference route closely fit Teodor's math competition, C++/Python, and edge AI inference interests, with an R&D office in Beijing and a 2027 intern program.",
     "sources": [
       "https://www.minimaxi.com/careers",
       "https://www.minimax.io/news/minimax-at-humanx-2026",
@@ -398,23 +583,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "DP Technology",
     "name_zh": "深势科技（北京深势科技有限公司）",
-    "city": "北京（总部，海淀区中关村）",
+    "city": "Beijing (HQ, Zhongguancun, Haidian District)",
     "founded_year": "2018",
-    "category": "AI for Science（分子动力学）",
+    "category": "AI for Science (molecular dynamics)",
     "founders": [
-      { "name": "孙伟杰 (Weijie Sun)", "title": "创始人兼 CEO", "contact": "未公开", "contact_note": "官网招聘邮箱 dpzhaopin@dp.tech 或 hr@dp.tech（Contact/Careers 页）" },
-      { "name": "张林峰 (Linfeng Zhang)", "title": "创始人兼首席科学家 CSO", "contact": "未公开", "contact_note": "可通过 dpzhaopin@dp.tech 联系" },
-      { "name": "鄂维南 (Weinan E)", "title": "首席科学顾问", "contact": "未公开", "contact_note": "官网 General info@dp.tech（Contact 页）" }
+      {
+        "name": "孙伟杰 (Weijie Sun)",
+        "title": "Founder & CEO",
+        "contact": "未公开",
+        "contact_note": "Recruiting emails dpzhaopin@dp.tech or hr@dp.tech (Contact/Careers page)"
+      },
+      {
+        "name": "张林峰 (Linfeng Zhang)",
+        "title": "Founder & Chief Scientist (CSO)",
+        "contact": "未公开",
+        "contact_note": "Reachable via dpzhaopin@dp.tech"
+      },
+      {
+        "name": "鄂维南 (Weinan E)",
+        "title": "Chief Scientific Advisor",
+        "contact": "未公开",
+        "contact_note": "General contact info@dp.tech (Contact page)"
+      }
     ],
-    "goal": "加速科学发现、释放科学价值，打造能够自主进行科学探索的 AI 科学家与智能系统。",
-    "alignment": "深势科技做「AI for Science」：以 DeePMD「深度势能」分子模拟为核心，用机器学习+物理建模+高性能计算求解微观科学问题，与 Teodor 的强项高度同构——数奥 4 金带来的数学建模功底正是其算法岗最看重的底层能力；C++（竞赛编程）与 Python 可对接其大模型算法、Agent/多模态算法等岗位；SDR 项目（电路板设计、Arduino 时序电路、噪声滤波）体现硬件到算法再到数学建模的全栈工程能力；「AI/ML 改进信号处理并在小设备低延迟低功耗运行」方向可延伸到 Trisol 训练与推理平台及微尺度器件高效计算。总部北京海淀中关村，2027 暑期可直接入职。",
+    "goal": "Accelerate scientific discovery and unlock scientific value by building AI scientists and intelligent systems capable of autonomous scientific exploration.",
+    "alignment": "DP Technology does 'AI for Science': centered on DeePMD 'deep potential' molecular simulation, it uses machine learning + physical modeling + high-performance computing to solve microscopic scientific problems — highly isomorphic to Teodor's strengths. The mathematical-modeling foundation behind his 4 math Olympiad golds is exactly the underlying ability its algorithm roles value most; C++ (competitive programming) and Python can connect to its large-model algorithm and agent/multimodal algorithm roles; the SDR project (board design, Arduino timing circuits, noise filtering) demonstrates full-stack engineering ability spanning hardware, algorithms, and mathematical modeling; and the 'AI/ML improving signal processing with low-latency/low-power operation on small devices' direction extends to the Trisol training & inference platform and efficient computation on micro-scale devices. Headquartered in Zhongguancun, Haidian, Beijing, with direct onboarding possible for summer 2027.",
     "fit_reasons": [
-      "数学与建模强项契合 AI for Science 方法论：DeePMD 本质是机器学习+物理建模+高性能计算，数奥 4 金是算法岗最看重的底层能力",
-      "编程与工程能力对口：大模型算法、Agent/多模态算法等岗，C++/Python 及电路板设计经验可无缝衔接",
-      "边缘 AI 推理兴趣可落地：与 Trisol 训练与推理平台及微尺度器件高效计算方向相通",
-      "地点与国际化匹配：总部北京海淀中关村，英文流利 + 中文中级适配国际化团队"
+      "Math & modeling strengths fit the AI-for-Science methodology: DeePMD is essentially machine learning + physical modeling + HPC, and 4 math Olympiad golds are the underlying ability algorithm roles value most",
+      "Programming & engineering abilities align: C++/Python and board-design experience transfer seamlessly to large-model algorithm and agent/multimodal algorithm roles",
+      "Edge AI inference interest has an outlet: it connects with the Trisol training & inference platform and efficient computation on micro-scale devices",
+      "Location and international fit: HQ in Zhongguancun, Haidian, Beijing; fluent English + intermediate Chinese suits an international team"
     ],
-    "reasoning": "深势科技是「AI for Science」赛道头部公司，总部就在北京，底层是数学建模+机器学习+高性能计算，与 Teodor 的数学竞赛、C++/Python 及边缘 AI 推理研究兴趣高度对口。",
+    "reasoning": "DP Technology is a leading 'AI for Science' company headquartered in Beijing, built on mathematical modeling + machine learning + HPC — a strong match for Teodor's math-competition, C++/Python, and edge AI inference research interests.",
     "sources": [
       "https://www.dp.tech/en/about",
       "https://www.dp.tech/en/contact",
@@ -424,22 +624,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "SoundAI",
     "name_zh": "声智科技（北京声智科技有限公司）",
-    "city": "北京（总部）",
+    "city": "Beijing (HQ)",
     "founded_year": "2016",
-    "category": "声学 AI / 边缘智能硬件（音频信号处理 + AI）",
+    "category": "Acoustic AI / edge intelligent hardware (audio signal processing + AI)",
     "founders": [
-      { "name": "陈孝良 (Chen Xiaoliang)", "title": "创始人兼董事长/CEO", "contact": "官网 www.soundai.com / 微信公众号「声智科技」", "contact_note": "公司官方渠道；招聘邮箱 hr@soundai.com 见官方招聘简章" },
-      { "name": "李智勇 (Li Zhiyong)", "title": "联合创始人兼副总裁", "contact": "未公开", "contact_note": "企业信用信息平台仅披露职务" }
+      {
+        "name": "陈孝良 (Chen Xiaoliang)",
+        "title": "Founder & Chairman/CEO",
+        "contact": "官网 www.soundai.com / 微信公众号「声智科技」",
+        "contact_note": "Official company channels; recruiting email hr@soundai.com in the official recruiting notice"
+      },
+      {
+        "name": "李智勇 (Li Zhiyong)",
+        "title": "Co-founder & Vice President",
+        "contact": "未公开",
+        "contact_note": "Only the role is disclosed on corporate credit-information platforms"
+      }
     ],
-    "goal": "让万物互联更智能——专注声学计算与人工智能交叉领域，以「AI 算法 + AI 硬件 + AI 订阅」模式让机器更智能。",
-    "alignment": "声智科技的核心是远场声学信号处理与边缘 AI 的交叉地带，恰好落在 Teodor 两个最强主轴之间：其一，他的 SDR 接收机项目（电路板设计、Arduino 时序电路、数学建模、噪声滤波）与声智的麦克风阵列、噪声抑制/回声消除等声学算法高度同源；其二，他研究的「AI/ML 改进信号处理并在小型设备低延迟低功耗运行」，正对应声智自研壹元大模型 AzeroGPT 的 MoE 动态路由、端侧听觉模型以及边缘 SDK 部署（NVIDIA Jetson/FPGA 等）。数奥 4 金加 C++/Python 竞赛编程，让他在语音唤醒、模型量化与推理优化岗位具备稀缺优势。",
+    "goal": "Make the connected world smarter — focusing on the intersection of acoustic computing and AI, using an 'AI algorithm + AI hardware + AI subscription' model to make machines more intelligent.",
+    "alignment": "SoundAI's core sits at the intersection of far-field acoustic signal processing and edge AI — squarely between Teodor's two strongest axes. First, his SDR receiver project (board design, Arduino timing circuits, mathematical modeling, noise filtering) is highly homologous to SoundAI's acoustic algorithms such as microphone arrays and noise suppression/echo cancellation. Second, his research on 'using AI/ML to improve signal processing with low-latency/low-power operation on small devices' maps to SoundAI's in-house Yuan-model AzeroGPT with MoE dynamic routing, on-device auditory models, and edge SDK deployment (NVIDIA Jetson/FPGA, etc.). Math Olympiad 4 golds plus C++/Python competitive programming give him a rare edge in voice-wakeup, model-quantization, and inference-optimization roles.",
     "fit_reasons": [
-      "声学信号处理高度对口：SDR 接收机（电路板设计、数学建模、噪声滤波）与远场声学算法、噪声抑制/回声消除同源",
-      "边缘 AI 推理兴趣契合：端侧听觉模型与边缘 SDK 部署（NVIDIA Jetson/FPGA），对应低延迟低功耗边缘推理方向",
-      "强数学 + 编程背景：4 枚数学奥赛金牌与 C++/Python 竞赛编程，契合算法/模型训练（语音唤醒、MoE 动态路由）岗位",
-      "硬件与 EE 能力互补：Arduino、电路板设计与制造、调试经验，契合『AI 算法 + AI 硬件』中的声学芯片与智能终端方向"
+      "Acoustic signal processing is a strong match: the SDR receiver (board design, mathematical modeling, noise filtering) is homologous to far-field acoustic algorithms, noise suppression, and echo cancellation",
+      "Edge AI inference interest fits: on-device auditory models and edge SDK deployment (NVIDIA Jetson/FPGA) correspond to low-latency/low-power edge inference",
+      "Strong math + programming background: 4 math Olympiad golds and C++/Python competitive programming fit algorithm/model-training roles (voice wakeup, MoE dynamic routing)",
+      "Complementary hardware & EE ability: Arduino, board design & fabrication, and debugging experience fit the acoustic-chip and smart-terminal direction within 'AI algorithm + AI hardware'"
     ],
-    "reasoning": "声智科技是中科院声学所背景的声学 AI 龙头，恰好横跨 Teodor 最强的信号处理/硬件功底与他最想深入的边缘 AI 推理方向，北京总部能提供 2027 暑期实习场景。",
+    "reasoning": "SoundAI is a leading acoustic-AI company with roots in the Chinese Academy of Sciences' Institute of Acoustics, spanning both Teodor's strongest signal-processing/hardware skills and the edge AI inference direction he most wants to go deeper into; its Beijing HQ can provide a summer-2027 internship setting.",
     "sources": [
       "https://shop.soundai.com/about-us-2/",
       "https://www.gsm.pku.edu.cn/case/info/1048/2369.htm",
@@ -449,22 +659,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Langboat Technology",
     "name_zh": "澜舟科技（北京澜舟科技有限公司）",
-    "city": "北京（总部，海淀区中关村）",
+    "city": "Beijing (HQ, Zhongguancun, Haidian District)",
     "founded_year": "2021",
-    "category": "大模型与推理（NLP 大模型 / 可信智能体）",
+    "category": "Large models & reasoning (NLP large models / trustworthy agents)",
     "founders": [
-      { "name": "周明 (Ming Zhou)", "title": "创始人、CEO（前微软亚洲研究院副院长）", "contact": "hr@langboat.com", "contact_note": "公司招聘邮箱，公开于官网招聘页" },
-      { "name": "李京梅 (Jingmei Li)", "title": "合伙人、联席 CEO", "contact": "未公开", "contact_note": "官网『关于我们-核心团队』页有公开简介" }
+      {
+        "name": "周明 (Ming Zhou)",
+        "title": "Founder & CEO (former Deputy Managing Director of Microsoft Research Asia)",
+        "contact": "hr@langboat.com",
+        "contact_note": "Company recruiting email, published on the website's recruiting page"
+      },
+      {
+        "name": "李京梅 (Jingmei Li)",
+        "title": "Partner & Co-CEO",
+        "contact": "未公开",
+        "contact_note": "Public profile on the 'About Us – Core Team' page"
+      }
     ],
-    "goal": "以全栈自研的孟子大模型和可信智能体技术体系为核心，打造企业级认知智能平台，让企业拥有可信的 AI 数字员工。",
-    "alignment": "澜舟科技专注大模型与可信智能体，并在智能会议/语音等场景有真实的音频信号处理需求，与 Teodor 的电气工程与信号处理背景直接对口；他在 SDR 接收机、噪声滤波、电路板设计上的动手经验，可迁移到语音降噪、VAD、端侧推理等落地方向。公司设博士后科研工作站、长期招研究型实习生并深耕轻量化模型与本地化部署，正好契合他「在小型设备低延迟低功耗做 AI 推理」的研究兴趣；扎实的数学竞赛功底与 C++/Python 能力，正是大模型算法研究与推理优化所需的核心基础。",
+    "goal": "Centered on the fully self-developed Mengzi large model and trustworthy-agent technology stack, build an enterprise cognitive-intelligence platform so enterprises can have trustworthy AI digital employees.",
+    "alignment": "Langboat focuses on large models and trustworthy agents, with real audio signal-processing needs in scenarios like smart meetings/speech — a direct match for Teodor's electrical-engineering and signal-processing background. His hands-on experience with SDR receivers, noise filtering, and board design can transfer to voice denoising, VAD, and on-device inference. The company runs a post-doctoral research station, recruits research interns on an ongoing basis, and works deeply on lightweight models and localized deployment — fitting his research interest in 'low-latency/low-power AI inference on small devices.' His solid math-competition foundation and C++/Python ability are exactly the core basis for large-model algorithm research and inference optimization.",
     "fit_reasons": [
-      "信号处理/语音背景契合：澜舟智会（智能会议助手）涉及降噪、语音激活检测(VAD)、ASR 等，SDR 接收机、噪声滤波经验可直接迁移",
-      "数学竞赛金牌契合研究岗：重视科研人才（博士后工作站、研究型实习生），强数学背景在推理算法研究中有优势",
-      "边缘 AI 推理兴趣契合：深耕轻量化模型与本地化部署，与『小型设备低延迟低功耗推理』方向高度吻合",
-      "C++/Python 技能契合：训练/推理优化与智能体工程需要 Python 与 C++，竞赛编程功底正对口"
+      "Signal-processing/speech background fits: Langboat Zhihui (smart meeting assistant) involves denoising, voice activity detection (VAD), ASR, etc.; SDR receiver and noise-filtering experience transfers directly",
+      "Math Olympiad golds fit research roles: the company values research talent (post-doc station, research interns), and a strong math background is an advantage in inference-algorithm research",
+      "Edge AI inference interest fits: deep work on lightweight models and localized deployment matches 'low-latency/low-power inference on small devices' closely",
+      "C++/Python skills fit: training/inference optimization and agent engineering need Python and C++, and competitive programming is exactly right"
     ],
-    "reasoning": "澜舟是中国最早以大模型为创业目标的企业之一，由 NLP 泰斗周明（前微软亚洲研究院副院长）创办，既有大模型算法研究平台，又有语音/信号处理相关落地场景，与 Teodor 的工程+数学+边缘推理复合背景高度匹配。",
+    "reasoning": "Langboat is one of China's earliest companies founded with large models as the goal, created by NLP authority Ming Zhou (former Deputy Managing Director of Microsoft Research Asia); it offers both a large-model algorithm research platform and speech/signal-processing application scenarios, matching Teodor's combined engineering + math + edge inference background well.",
     "sources": [
       "https://www.langboat.com/en/about",
       "https://www.langboat.com/about/resume",
@@ -474,23 +694,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "SenseTime",
     "name_zh": "商汤科技（商汤集团股份有限公司）",
-    "city": "香港（全球总部），北京有研发中心（海淀区）",
+    "city": "Hong Kong (global HQ), R&D center in Beijing (Haidian)",
     "founded_year": "2014",
-    "category": "大模型与多模态 AI（视觉 + 生成式 AI + 推理）",
+    "category": "Large models & multimodal AI (vision + generative AI + reasoning)",
     "founders": [
-      { "name": "汤晓鸥 (Tang Xiao'ou)", "title": "创始人 / 香港中文大学教授（2023 年逝世）", "contact": "未公开", "contact_note": "官网设「致敬创始人」专页 sensetime.com/xo" },
-      { "name": "徐立 (Xu Li)", "title": "联合创始人、董事会执行主席、CEO", "contact": "未公开", "contact_note": "校园招聘邮箱 hr.campus@sensetime.com" },
-      { "name": "徐冰 (Xu Bing)", "title": "联合创始人、执行董事", "contact": "未公开", "contact_note": "见港交所年报董事会信息" }
+      {
+        "name": "汤晓鸥 (Tang Xiao'ou)",
+        "title": "Founder / Professor at the Chinese University of Hong Kong (passed away in 2023)",
+        "contact": "未公开",
+        "contact_note": "The website has a 'Tribute to the Founder' page: sensetime.com/xo"
+      },
+      {
+        "name": "徐立 (Xu Li)",
+        "title": "Co-founder, Executive Chairman of the Board & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting email hr.campus@sensetime.com"
+      },
+      {
+        "name": "徐冰 (Xu Bing)",
+        "title": "Co-founder & Executive Director",
+        "contact": "未公开",
+        "contact_note": "See board information in the HKEX annual report"
+      }
     ],
-    "goal": "坚持原创，让 AI 引领人类进步。",
-    "alignment": "商汤以计算机视觉与多模态大模型为核心，正把推理能力下沉到国产芯片与端侧设备（绝影 Sage 端侧大模型、SenseNova Flash 系列聚焦国产芯片推理）。Teodor 的电气工程背景（电路板设计、SDR、Arduino 时序电路、噪声滤波与数学建模）与商汤端侧/边缘 AI 推理及算力基础设施优化方向天然契合；数奥 4 金与竞赛级 C++/Python 对应其大模型数学推理、强化学习算法与工程优化岗位；他「用 AI/ML 改进信号处理并在小设备低延迟低功耗运行」的兴趣，与商汤国产芯片推理、端侧模型部署方向高度一致。",
+    "goal": "Stay committed to original innovation and let AI lead human progress.",
+    "alignment": "SenseTime, centered on computer vision and multimodal large models, is pushing reasoning capability down to domestic chips and on-device hardware (the SenseNova/Sage on-device large models and the SenseNova Flash series focused on domestic-chip inference). Teodor's electrical-engineering background (board design, SDR, Arduino timing circuits, noise filtering, and mathematical modeling) naturally fits SenseTime's on-device/edge AI inference and compute-infrastructure optimization directions; math Olympiad 4 golds and competition-level C++/Python map to its large-model mathematical reasoning, reinforcement-learning, and engineering-optimization roles; and his interest in 'using AI/ML to improve signal processing with low-latency/low-power operation on small devices' aligns closely with SenseTime's domestic-chip inference and on-device model deployment.",
     "fit_reasons": [
-      "强数学背景：4 枚数学奥赛金牌契合大模型数学推理/强化学习算法岗位，『无限原力』人才计划面向在读学生招实习",
-      "信号处理 + 硬件背景：SDR、电路板设计与 Arduino 时序电路契合端侧/边缘 AI 推理与国产芯片适配优化方向",
-      "C++/Python 竞赛编程契合大装置 SenseCore 与推理系统工程岗位",
-      "研究兴趣契合：『AI/ML 改进信号处理并在小设备低延迟低功耗运行』正是国产芯片推理与端侧模型发力点"
+      "Strong math background: 4 math Olympiad golds fit large-model mathematical-reasoning/reinforcement-learning algorithm roles; the 'Infinite Force' talent program recruits students for internships",
+      "Signal processing + hardware background: SDR, board design, and Arduino timing circuits fit on-device/edge AI inference and domestic-chip adaptation/optimization",
+      "C++/Python competitive programming fits SenseCore infrastructure and inference-systems engineering roles",
+      "Research interest fits: 'using AI/ML to improve signal processing with low-latency/low-power operation on small devices' is exactly the focus of domestic-chip inference and on-device models"
     ],
-    "reasoning": "商汤是中国计算机视觉与多模态大模型龙头，2026 年持续发力大模型推理（国产芯片万亿级 Token 负载、端侧模型），北京设研发中心并面向在读学生招 2027 暑期实习。",
+    "reasoning": "SenseTime is a Chinese leader in computer vision and multimodal large models, continuing to push large-model inference in 2026 (trillion-level token loads on domestic chips, on-device models); it has an R&D center in Beijing and recruits current students for summer-2027 internships.",
     "sources": [
       "https://www.sensetime.com/cn",
       "https://www.sensetime.com/cn/investor",
@@ -500,23 +735,38 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "4Paradigm (Phancy)",
     "name_zh": "第四范式（北京第四范式智能技术股份有限公司）",
-    "city": "北京（总部，海淀区上地）",
+    "city": "Beijing (HQ, Shangdi, Haidian District)",
     "founded_year": "2014",
-    "category": "AI 推理基础设施 / 大模型与端侧推理（企业级 AI 平台）",
+    "category": "AI inference infrastructure / large models & on-device inference (enterprise AI platform)",
     "founders": [
-      { "name": "戴文渊 (Dai Wenyuan)", "title": "创始人、董事长兼 CEO（中国首位 ACM 程序设计世界冠军）", "contact": "未公开", "contact_note": "招聘邮箱 zhaopei@4paradigm.com 或 aicampus@4paradigm.com" },
-      { "name": "陈雨强 (Chen Yuqiang)", "title": "联合创始人、执行董事兼首席研究科学家", "contact": "未公开", "contact_note": "可经官网 careers 页联系" },
-      { "name": "杨强 (Qiang Yang)", "title": "联合创始人 / 首席 AI 科学家（港科大教授）", "contact": "未公开", "contact_note": "个人邮箱未公开" }
+      {
+        "name": "戴文渊 (Dai Wenyuan)",
+        "title": "Founder, Chairman & CEO (China's first ACM programming world champion)",
+        "contact": "未公开",
+        "contact_note": "Recruiting email zhaopei@4paradigm.com or aicampus@4paradigm.com"
+      },
+      {
+        "name": "陈雨强 (Chen Yuqiang)",
+        "title": "Co-founder, Executive Director & Chief Research Scientist",
+        "contact": "未公开",
+        "contact_note": "Reachable via the website careers page"
+      },
+      {
+        "name": "杨强 (Qiang Yang)",
+        "title": "Co-founder / Chief AI Scientist (Professor at HKUST)",
+        "contact": "未公开",
+        "contact_note": "Personal email not public"
+      }
     ],
-    "goal": "以「AI for Everyone」为使命，打造全球高效、规模化的「Token 工厂」，让 AI 能力以标准化、规模化和可持续的方式被生产、交付和使用。",
-    "alignment": "Teodor 的电气与系统工程背景、信号处理研究（SDR、噪声滤波、数学建模）以及对边缘 AI 推理的兴趣，与第四范式大力布局的端侧大模型推理（ModelHub AIoT）和基于 OpenHarmony + 海思芯片的 AI 智能硬件方向高度重合；公司需要同时具备硬件设计、Arduino/嵌入式、电路仿真与算法建模能力的交叉型人才。创始人戴文渊是中国首位 ACM 程序设计世界冠军，公司普遍看重算法与竞赛编程，Teodor 的数奥 4 金、C++/Python 竞赛编程与之天然同频。",
+    "goal": "With the mission 'AI for Everyone,' build a highly efficient, global-scale 'Token factory' so AI capability can be produced, delivered, and used in a standardized, scalable, and sustainable way.",
+    "alignment": "Teodor's electrical and systems-engineering background, signal-processing research (SDR, noise filtering, mathematical modeling), and interest in edge AI inference overlap strongly with 4Paradigm's on-device large-model inference (ModelHub AIoT) and its AI smart-hardware direction built on OpenHarmony + HiSilicon chips; the company needs cross-disciplinary talent with hardware design, Arduino/embedded, circuit-simulation, and algorithm-modeling skills. Founder Dai Wenyuan is China's first ACM programming world champion, and the company broadly values algorithms and competitive programming — naturally in sync with Teodor's 4 math Olympiad golds and C++/Python competitive programming.",
     "fit_reasons": [
-      "端侧/边缘 AI 推理方向直接对口：ModelHub AIoT 可在端侧离线部署 DeepSeek R1、Qwen 等小尺寸模型，主打低时延、低功耗，契合小型设备低延迟低功耗推理目标",
-      "硬件 + AI 交叉岗位稀缺且匹配：基于 OpenHarmony + 海思芯片打造 AI 智能硬件，电路板设计、Arduino、SDR、电路仿真能力正好覆盖",
-      "强算法竞赛基因与创始人同频：创始人戴文渊是中国首位 ACM 世界冠军，重视算法工程，数学/编程特长高度匹配",
-      "北京总部 + 可投递通道：总部北京海淀区，招聘渠道公开（zhaopei@4paradigm.com 等）"
+      "On-device/edge AI inference is a direct fit: ModelHub AIoT can deploy small models like DeepSeek R1 and Qwen offline on-device, targeting low latency and low power — matching the goal of low-latency/low-power inference on small devices",
+      "Scarce and matching hardware + AI crossover roles: building AI smart hardware on OpenHarmony + HiSilicon chips; board design, Arduino, SDR, and circuit-simulation skills cover exactly that",
+      "Strong competitive-programming genes in sync with the founder: founder Dai Wenyuan is China's first ACM world champion and values algorithm engineering; math/programming strengths match well",
+      "Beijing HQ + open application channel: HQ in Haidian, Beijing, with public recruiting channels (zhaopei@4paradigm.com, etc.)"
     ],
-    "reasoning": "第四范式既是企业级 AI/大模型推理基础设施平台，又正重点布局端侧 AI 推理与 AI 智能硬件，与 Teodor 的电气工程、信号处理和边缘 AI 推理兴趣高度重叠；创始人竞赛背景与其数学/编程特长同频。",
+    "reasoning": "4Paradigm is both an enterprise AI/large-model inference-infrastructure platform and a company actively building out on-device AI inference and AI smart hardware — overlapping strongly with Teodor's electrical engineering, signal processing, and edge AI inference interests; the founder's competitive-programming background resonates with his math/programming strengths.",
     "sources": [
       "https://phancy.ai/about/",
       "https://en.4paradigm.com/about/team.html",
@@ -526,22 +776,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "ByteDance (Doubao / Seed)",
     "name_zh": "字节跳动（豆包大模型 / Seed 研究）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2012",
-    "category": "大模型与推理（豆包 / Seed 基础研究）",
+    "category": "Large models & inference (Doubao / Seed fundamental research)",
     "founders": [
-      { "name": "张一鸣", "title": "创始人", "contact": "未公开", "contact_note": "官方招聘官网 jobs.bytedance.com（实习/校招入口）" },
-      { "name": "梁汝波", "title": "现任 CEO", "contact": "未公开", "contact_note": "官方招聘官网 jobs.bytedance.com" }
+      {
+        "name": "张一鸣",
+        "title": "Founder",
+        "contact": "未公开",
+        "contact_note": "Official careers site jobs.bytedance.com (internship/campus entry)"
+      },
+      {
+        "name": "梁汝波",
+        "title": "Current CEO",
+        "contact": "未公开",
+        "contact_note": "Official careers site jobs.bytedance.com"
+      }
     ],
-    "goal": "「激发创造，丰富生活」；豆包是国内用户规模领先的 AI 助手，Seed 团队专注大模型基础研究与推理，持续探索 AGI。",
-    "alignment": "豆包/Seed 的推理优化、强化学习、模型效率与端侧部署方向，正需要数学建模与 C++/Python 底层能力；字节北京有大量面向在校生的算法/工程实习岗，对国际背景与英文流利的学生友好，是「想学写 AI 代码」最实战的平台之一。",
+    "goal": "Inspire creativity, enrich life. Doubao is one of China's most widely used AI assistants, while the Seed team focuses on foundational large-model research and inference as it continues to pursue AGI.",
+    "alignment": "Doubao/Seed's inference optimization, reinforcement learning, model efficiency, and on-device deployment require solid math modeling and C++/Python fundamentals. ByteDance has a large number of algorithm and engineering internship roles for students in Beijing, is friendly to international students with strong English, and is one of the most hands-on platforms for someone who wants to learn to write AI code.",
     "fit_reasons": [
-      "数奥 4 金 + C++/Python 竞赛编程，匹配大模型推理、RL 与算法优化岗的核心要求",
-      "端侧/边缘推理方向（豆包端侧小模型）契合「小设备低延迟低功耗推理」研究兴趣",
-      "北京总部实习岗密集、流程成熟，对英文流利的国际背景学生友好",
-      "可同时接触推理引擎、评测与模型效率优化，是把数学/工程能力落地的实战场景"
+      "Four national math olympiad golds plus competitive C++/Python match the core requirements of large-model inference, RL, and algorithm-optimization roles",
+      "The on-device/edge inference direction (Doubao's on-device small models) fits the research interest in low-latency, low-power inference on small devices",
+      "Beijing HQ has dense internship openings with mature processes and is friendly to international students with strong English",
+      "Opportunity to work across inference engines, evaluation, and model-efficiency optimization — a hands-on setting for turning math and engineering skills into impact"
     ],
-    "reasoning": "字节是北京 AI 人才需求最旺盛的大厂之一，豆包/Seed 在推理与端侧方向投入巨大，实习岗多、含金量高，是最务实的暑期目标之一。",
+    "reasoning": "ByteDance is one of the largest employers of AI talent in Beijing; Doubao/Seed invest heavily in inference and on-device directions, with many high-value internship roles, making it one of the most practical summer targets.",
     "sources": [
       "https://jobs.bytedance.com/",
       "https://seed.bytedance.com/",
@@ -551,21 +811,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Baidu (ERNIE / PaddlePaddle)",
     "name_zh": "百度（文心大模型 / 飞桨）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2000",
-    "category": "大模型与推理（文心 ERNIE / 飞桨深度学习平台）",
+    "category": "Large models & inference (ERNIE / PaddlePaddle deep learning platform)",
     "founders": [
-      { "name": "李彦宏", "title": "创始人、董事长兼 CEO", "contact": "未公开", "contact_note": "校招官网 talent.baidu.com（实习/校招入口）" }
+      {
+        "name": "李彦宏",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site talent.baidu.com (internship/campus entry)"
+      }
     ],
-    "goal": "「用科技让复杂的世界更简单」；以文心大模型与飞桨深度学习平台，提供从训练到推理的全栈 AI 能力。",
-    "alignment": "飞桨(PaddlePaddle)推理引擎、文心大模型推理优化与算子开发需要扎实的 C++/Python 与数学功底；百度深度学习技术及应用国家工程研究中心在北京，实习岗覆盖推理引擎、模型压缩与国产硬件适配，与 Teodor 的数学/工程/边缘推理背景高度契合。",
+    "goal": "Make the complex world simpler through technology; with the ERNIE large model and the PaddlePaddle deep learning platform, Baidu delivers full-stack AI capabilities from training to inference.",
+    "alignment": "PaddlePaddle's inference engine, ERNIE model inference optimization, and operator development require solid C++/Python and math skills. Baidu's National Engineering Research Center for Deep Learning Technology and Applications is in Beijing, and its internships span inference engines, model compression, and domestic-hardware adaptation — a strong match with Teodor's math, engineering, and edge-inference background.",
     "fit_reasons": [
-      "飞桨推理引擎与算子优化需要 C++/Python 与数学建模，匹配竞赛编程 + 数奥 4 金",
-      "模型压缩/量化与端侧部署方向，契合「小设备低延迟低功耗推理」研究兴趣",
-      "北京总部 + 成熟校招/实习体系（talent.baidu.com），流程清晰",
-      "可接触国产硬件（昆仑芯等）适配，复用硬件与信号处理背景"
+      "PaddlePaddle inference-engine and operator optimization require C++/Python and math modeling, matching competitive programming plus four olympiad golds",
+      "Model compression/quantization and on-device deployment fit the research interest in low-latency, low-power inference on small devices",
+      "Beijing HQ with a mature campus/internship system (talent.baidu.com) and clear processes",
+      "Exposure to domestic-hardware adaptation (e.g., Kunlunxin), reusing hardware and signal-processing background"
     ],
-    "reasoning": "百度是北京 AI 基础设施与文心大模型的代表性大厂，推理与深度学习平台岗位对口且实习体系成熟，是稳妥的高价值目标。",
+    "reasoning": "Baidu is a representative Beijing big-tech company in AI infrastructure and the ERNIE large model; its inference and deep-learning-platform roles are well-matched and its internship system is mature, making it a solid, high-value target.",
     "sources": [
       "https://talent.baidu.com/",
       "https://wenxin.baidu.com/",
@@ -575,21 +840,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Huawei (Noah's Ark Lab / Ascend)",
     "name_zh": "华为（诺亚方舟实验室 / 昇腾 AI）",
-    "city": "深圳（总部），北京设研究所（海淀区）",
+    "city": "Shenzhen (HQ), Beijing research institute (Haidian)",
     "founded_year": "1987",
-    "category": "AI 推理基础设施 / 大模型（昇腾 NPU / 诺亚方舟研究）",
+    "category": "AI inference infrastructure / large models (Ascend NPU / Noah's Ark research)",
     "founders": [
-      { "name": "任正非", "title": "创始人", "contact": "未公开", "contact_note": "校招官网 career.huawei.com（实习/校招入口）" }
+      {
+        "name": "任正非",
+        "title": "Founder",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site career.huawei.com (internship/campus entry)"
+      }
     ],
-    "goal": "昇腾提供「芯片 + 推理引擎 MindSpore + 全栈」的 AI 计算底座，诺亚方舟实验室专注 AI 前沿研究与推理效率。",
-    "alignment": "昇腾推理引擎、MindSpore 算子优化与诺亚方舟的推理/效率研究，需要体系结构 + 数学 + C++/Python 的复合背景；Teodor 的电气工程、电路/信号处理与竞赛数学功底，正适合其「软硬协同、国产芯片推理优化」的岗位方向，北京研究所提供实习机会。",
+    "goal": "Ascend provides an AI computing foundation spanning chip + MindSpore inference engine + full stack, while Noah's Ark Lab focuses on cutting-edge AI research and inference efficiency.",
+    "alignment": "Ascend's inference engine, MindSpore operator optimization, and Noah's Ark's inference/efficiency research require a combined background in computer architecture, math, and C++/Python. Teodor's electrical engineering, circuit/signal processing, and competitive-math background fits its software-hardware co-design and domestic-chip inference-optimization roles, and the Beijing research institute offers internships.",
     "fit_reasons": [
-      "昇腾/MindSpore 算子与推理优化需要 C++/Python + 体系结构，匹配竞赛编程与 EE 背景",
-      "软硬协同 + 国产芯片推理适配，契合电路/信号处理与边缘 AI 推理兴趣",
-      "诺亚方舟实验室的推理效率研究方向，与「让模型跑得更快更省」目标一致",
-      "北京研究所岗位多，实习对硬件/算法/软件方向学生友好"
+      "Ascend/MindSpore operator and inference optimization require C++/Python plus architecture skills, matching competitive programming and an EE background",
+      "Software-hardware co-design and domestic-chip inference adaptation fit the interests in circuit/signal processing and edge AI inference",
+      "Noah's Ark Lab's inference-efficiency research aligns with the goal of making models run faster and cheaper",
+      "The Beijing research institute has many openings and is friendly to students in hardware, algorithm, and software directions"
     ],
-    "reasoning": "华为昇腾 + 诺亚方舟是国产 AI 推理底座的核心力量，软硬协同方向与 Teodor 的电气工程 + 数学 + 边缘推理背景高度匹配。",
+    "reasoning": "Huawei Ascend plus Noah's Ark Lab form a core force in China's AI inference infrastructure; its software-hardware co-design direction matches Teodor's electrical engineering + math + edge-inference background.",
     "sources": [
       "https://career.huawei.com/",
       "https://www.hiascend.com/",
@@ -599,21 +869,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Tencent (Hunyuan)",
     "name_zh": "腾讯（混元大模型）",
-    "city": "深圳（总部），北京设总部办公室/研发中心（海淀区）",
+    "city": "Shenzhen (HQ), Beijing headquarters office / R&D center (Haidian)",
     "founded_year": "1998",
-    "category": "大模型与推理（混元 Hunyuan）",
+    "category": "Large models & inference (Hunyuan)",
     "founders": [
-      { "name": "马化腾", "title": "创始人、董事会主席兼 CEO", "contact": "未公开", "contact_note": "校招官网 join.qq.com（实习/校招入口）" }
+      {
+        "name": "马化腾",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site join.qq.com (internship/campus entry)"
+      }
     ],
-    "goal": "「用户为本，科技向善」；混元大模型覆盖文本、多模态与推理能力，服务腾讯全线产品与开放平台。",
-    "alignment": "混元大模型的推理优化、Agent 与多模态方向需要数学 + 编程功底；腾讯北京办公室有大量 AI 研究与工程实习岗，对国际背景与英文流利的学生友好，是兼顾「大模型推理」与「稳定实习」的选择。",
+    "goal": "User value first, technology for good; the Hunyuan large model spans text, multimodal, and reasoning capabilities, serving all Tencent products and its open platform.",
+    "alignment": "Hunyuan's inference optimization, agent, and multimodal directions require math and programming skills. Tencent's Beijing office has many AI research and engineering internship roles and is friendly to international students with strong English, balancing large-model inference work with a stable internship experience.",
     "fit_reasons": [
-      "混元推理优化与 Agent 方向需要 C++/Python + 数学，匹配竞赛编程与数奥 4 金",
-      "端侧/轻量化模型方向，契合「小设备低延迟低功耗推理」研究兴趣",
-      "北京办公室实习岗多、体系成熟，对英文流利的国际学生友好",
-      "可接触大模型评测、推理引擎与多模态，拓宽 AI 工程视野"
+      "Hunyuan inference optimization and agent work require C++/Python plus math, matching competitive programming and four olympiad golds",
+      "The on-device/lightweight model direction fits the research interest in low-latency, low-power inference on small devices",
+      "The Beijing office has many internship roles with mature processes and is friendly to international students with strong English",
+      "Exposure to large-model evaluation, inference engines, and multimodal work broadens AI engineering horizons"
     ],
-    "reasoning": "腾讯混元是主流大厂的大模型团队，北京岗位充足、实习体系成熟，与 Teodor 的推理兴趣和数学/编程背景匹配，是务实的备选目标。",
+    "reasoning": "Tencent Hunyuan is a mainstream big-tech large-model team; with abundant Beijing roles and a mature internship system, it matches Teodor's inference interest and math/programming background and is a practical fallback target.",
     "sources": [
       "https://join.qq.com/",
       "https://hunyuan.tencent.com/"
@@ -622,21 +897,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Mobvoi",
     "name_zh": "出门问问（出门问问信息科技有限公司）",
-    "city": "北京（总部）",
+    "city": "Beijing (HQ)",
     "founded_year": "2012",
-    "category": "大模型与语音交互 / AI 硬件",
+    "category": "Large models & voice interaction / AI hardware",
     "founders": [
-      { "name": "李志飞", "title": "创始人、董事长兼 CEO（前 Google 科学家）", "contact": "未公开", "contact_note": "官网 www.mobvoi.com 及招聘渠道公开" }
+      {
+        "name": "李志飞",
+        "title": "Founder, Chairman & CEO (former Google scientist)",
+        "contact": "未公开",
+        "contact_note": "Official site www.mobvoi.com and public recruiting channels"
+      }
     ],
-    "goal": "定义下一代人机交互，以语音交互 + 大模型（序列猴子）打造 AI 软硬件产品。",
-    "alignment": "出门问问「语音信号处理 + AI + 硬件」的定位，直接命中 Teodor 最强的信号处理/硬件功底与他最想深入的 AI 方向：SDR 的电路设计、噪声滤波经验可迁移到语音前端处理与端侧模型部署，竞赛数学与 C++/Python 契合其语音识别、模型量化与推理优化岗位，是「硬件 + AI」交叉的稀缺匹配。",
+    "goal": "Define the next generation of human-computer interaction, building AI software and hardware products around voice interaction and its large model (Sequence Monkey).",
+    "alignment": "Mobvoi's positioning of voice signal processing + AI + hardware hits exactly the intersection of Teodor's strongest signal-processing/hardware skills and the AI direction he wants to go deeper into: his SDR circuit design and noise-filtering experience can transfer to voice front-end processing and on-device model deployment, while competitive math and C++/Python fit its speech recognition, model quantization, and inference-optimization roles — a rare match at the hardware + AI intersection.",
     "fit_reasons": [
-      "语音信号处理 + AI + 硬件定位，直接命中 SDR/信号处理 + 边缘 AI 兴趣",
-      "电路设计、噪声滤波经验可迁移到语音前端与端侧模型部署",
-      "数奥 4 金 + C++/Python 契合语音识别、模型量化与推理优化岗",
-      "北京总部，AI 软硬件结合方向稀缺且匹配"
+      "Voice signal processing + AI + hardware positioning directly hits the SDR/signal-processing + edge AI interests",
+      "Circuit design and noise-filtering experience transfer to voice front-end and on-device model deployment",
+      "Four olympiad golds plus C++/Python fit speech recognition, model quantization, and inference-optimization roles",
+      "Beijing HQ; the combined AI software + hardware direction is rare and well-matched"
     ],
-    "reasoning": "出门问问是北京少数「AI + 语音 + 硬件」一体化的公司，能把 Teodor 的信号处理与边缘 AI 推理兴趣同时用上，是差异化明显的高契合目标。",
+    "reasoning": "Mobvoi is one of the few Beijing companies integrating AI + voice + hardware, able to put Teodor's signal-processing and edge AI inference interests to use at once — a clearly differentiated, high-fit target.",
     "sources": [
       "https://www.mobvoi.com/",
       "https://zh.wikipedia.org/wiki/%E5%87%BA%E9%97%A8%E9%97%AE%E9%97%AE"
@@ -645,22 +925,32 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Pony.ai",
     "name_zh": "小马智行（北京小马智行科技有限公司）",
-    "city": "北京（总部，另有广州/硅谷/上海等研发中心）",
+    "city": "Beijing (HQ, plus R&D centers in Guangzhou, Silicon Valley, Shanghai, and elsewhere)",
     "founded_year": "2016",
-    "category": "自动驾驶 / 端侧 AI 推理",
+    "category": "Autonomous driving / on-device AI inference",
     "founders": [
-      { "name": "彭军 (James Peng)", "title": "联合创始人、CEO（前百度自动驾驶首席架构师、前 Google）", "contact": "未公开", "contact_note": "官网 pony.ai 招聘/团队页公开" },
-      { "name": "楼天城 (Lou Tiancheng)", "title": "联合创始人、CTO（连续 11 年 TopCoder 中国区冠军、两届 Google Code Jam 全球冠军）", "contact": "未公开", "contact_note": "官网 pony.ai 团队页公开" }
+      {
+        "name": "彭军 (James Peng)",
+        "title": "Co-founder & CEO (former Baidu autonomous-driving chief architect, ex-Google)",
+        "contact": "未公开",
+        "contact_note": "Public on the pony.ai careers/team page"
+      },
+      {
+        "name": "楼天城 (Lou Tiancheng)",
+        "title": "Co-founder & CTO (11-time TopCoder China champion, two-time Google Code Jam world champion)",
+        "contact": "未公开",
+        "contact_note": "Public on the pony.ai team page"
+      }
     ],
-    "goal": "让自动驾驶触手可及，打造全球领先的自动驾驶与移动出行技术。",
-    "alignment": "自动驾驶是「边缘 AI 推理」的极致场景——车载芯片上实时低延迟做感知/规划推理，并融合摄像头、雷达等传感器信号。这直接命中 Teodor 的 EE + 信号处理 + 边缘推理兴趣；而联合创始人楼天城是竞赛传奇（TopCoder/Code Jam 世界冠军、清华），与 Teodor 的数学奥赛 4 金 + 竞赛编程背景天然同频，是「竞赛背景 + 边缘 AI」双重契合的稀缺标的。",
+    "goal": "Make autonomous driving accessible by building world-leading autonomous-driving and mobility technology.",
+    "alignment": "Autonomous driving is the ultimate edge-AI-inference scenario — real-time, low-latency perception and planning on in-vehicle chips, fusing camera, radar, and other sensor signals. This hits Teodor's EE + signal-processing + edge-inference interests directly, and co-founder Lou Tiancheng is a competitive-programming legend (TopCoder/Code Jam world champion, Tsinghua), a natural fit with Teodor's four math olympiad golds and competitive programming — a rare target matching both competitive background and edge AI.",
     "fit_reasons": [
-      "楼天城为 TopCoder/Google Code Jam 世界冠军，与 Teodor 的数学奥赛 4 金 + 竞赛编程背景高度同频",
-      "自动驾驶 = 车载芯片实时低延迟边缘推理 + 传感器信号融合，直接命中 EE + 信号处理 + 边缘 AI 兴趣",
-      "C++/Python 底层系统与感知算法岗需求旺盛，匹配竞赛编程能力",
-      "北京总部 + 大量实习/校招岗，对国际背景学生友好"
+      "Lou Tiancheng is a TopCoder/Google Code Jam world champion, closely aligned with Teodor's four math olympiad golds and competitive-programming background",
+      "Autonomous driving = real-time low-latency edge inference on in-vehicle chips plus sensor fusion, directly hitting EE + signal processing + edge AI interests",
+      "Strong demand for C++/Python low-level systems and perception-algorithm roles, matching competitive-programming skills",
+      "Beijing HQ with many internship/campus roles, friendly to international students"
     ],
-    "reasoning": "小马智行把 Teodor 最强的两个标签——竞赛数学/编程 与 边缘 AI 推理——同时命中，且创始团队（楼天城）本身就是竞赛出身，是最「对口」的自动驾驶/端侧推理目标。",
+    "reasoning": "Pony.ai hits both of Teodor's strongest labels at once — competitive math/programming and edge AI inference — and its founding team (Lou Tiancheng) is itself from a competitive background, making it the most fitting autonomous-driving/on-device-inference target.",
     "sources": [
       "https://pony.ai/story",
       "https://pony.ai/about"
@@ -669,21 +959,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Unisound",
     "name_zh": "云知声（北京云知声信息技术有限公司）",
-    "city": "北京（总部）",
+    "city": "Beijing (HQ)",
     "founded_year": "2012",
-    "category": "语音 AI / 端侧智能芯片 / 大模型（智慧医疗 + 智慧生活）",
+    "category": "Voice AI / on-device smart chips / large models (smart healthcare + smart living)",
     "founders": [
-      { "name": "黄伟 (Huang Wei)", "title": "创始人兼 CEO（博士，前摩托罗拉）", "contact": "未公开", "contact_note": "官网 unisound.com 及港交所披露（AGI 第一股）公开" }
+      {
+        "name": "黄伟 (Huang Wei)",
+        "title": "Founder & CEO (PhD, former Motorola)",
+        "contact": "未公开",
+        "contact_note": "Public on unisound.com and in HKEX disclosures (the 'first AGI stock')"
+      }
     ],
-    "goal": "在中国生产智能，让全球共享智能——语音识别 + 自然语言理解 + AI 芯片 + 多模态大模型，服务智慧医疗与智慧生活。",
-    "alignment": "云知声从语音识别起步，自研 AI 语音芯片累计出货超一亿颗，端侧智能积累深厚；其远场语音、降噪与信号处理技术，与 Teodor 的 SDR（噪声滤波、电路设计、数学建模）高度同源；端侧芯片 + 低功耗推理直接命中「小设备低延迟低功耗边缘 AI 推理」兴趣，是「信号处理 + 硬件 + AI」三合一的高契合标的。",
+    "goal": "Produce intelligence in China and share it with the world — speech recognition + natural-language understanding + AI chips + multimodal large models, serving smart healthcare and smart living.",
+    "alignment": "Unisound started from speech recognition and has shipped over 100 million self-developed AI voice chips, with deep on-device expertise. Its far-field speech, noise-reduction, and signal-processing technologies are closely homologous with Teodor's SDR work (noise filtering, circuit design, math modeling), and its on-device chips + low-power inference directly hit the interest in low-latency, low-power edge AI inference on small devices — a high-fit target combining signal processing + hardware + AI.",
     "fit_reasons": [
-      "远场语音、降噪等信号处理技术，与 SDR 的噪声滤波/电路设计/数学建模直接同源",
-      "自研 AI 语音芯片（端侧出货超一亿颗）+ 低功耗推理，命中「小设备低延迟低功耗边缘推理」兴趣",
-      "语音识别、NLU、模型量化与推理优化岗需要 C++/Python + 数学，匹配竞赛编程 + 数奥 4 金",
-      "北京总部，港交所上市企业，实习/校招体系成熟"
+      "Far-field speech and noise-reduction signal-processing technologies are directly homologous with SDR noise filtering/circuit design/math modeling",
+      "Self-developed AI voice chips (over 100 million on-device units shipped) plus low-power inference hit the low-latency, low-power edge-inference interest on small devices",
+      "Speech recognition, NLU, model quantization, and inference-optimization roles require C++/Python plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ, HKEX-listed company with a mature internship/campus system"
     ],
-    "reasoning": "云知声是「信号处理 + AI 芯片 + 大模型」一体化的北京语音 AI 龙头，能把 Teodor 的信号处理、硬件与边缘推理兴趣同时用上，方向契合度极高。",
+    "reasoning": "Unisound is a Beijing voice-AI leader integrating signal processing + AI chips + large models, able to put Teodor's signal-processing, hardware, and edge-inference interests to use at once — a very high direction fit.",
     "sources": [
       "https://unisound.com/news/183",
       "https://news.qq.com/rain/a/20260518A06Q6500"
@@ -692,21 +987,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "DeepLang AI",
     "name_zh": "深言科技（北京深言科技有限责任公司）",
-    "city": "北京（总部，清华系）",
+    "city": "Beijing (HQ, Tsinghua-affiliated)",
     "founded_year": "2022",
-    "category": "NLP 大模型 / 文本智能引擎（低幻觉、结构化可验证）",
+    "category": "NLP large models / text-intelligence engine (low-hallucination, structured & verifiable)",
     "founders": [
-      { "name": "岂凡超 (Qi Fanchao)", "title": "创始人（清华自然语言处理实验室 THUNLP + 智源研究院背景）", "contact": "未公开", "contact_note": "清华电子系/官网公开报道" }
+      {
+        "name": "岂凡超 (Qi Fanchao)",
+        "title": "Founder (background in Tsinghua's THUNLP lab + BAAI)",
+        "contact": "未公开",
+        "contact_note": "Public coverage via Tsinghua EE department / official site"
+      }
     ],
-    "goal": "打造基于大规模预训练模型的新一代智能文本信息处理引擎，聚焦「低幻觉、结构化可验证」的语言模型训练与落地。",
-    "alignment": "深言科技孵化自清华 NLP 实验室（THUNLP）与智源研究院，与导师 Gene Wen 的清华 AI 背景同源；其「低幻觉、结构化可验证」的语言模型与推理方向，需要数学建模 + Python/C++ 工程；语言建模、语义理解与知识结构化的底层能力，正契合 Teodor 的数学竞赛功底与 AI reasoning 兴趣，是清华系研究型实习的优质入口。",
+    "goal": "Build a next-generation intelligent text-information-processing engine based on large-scale pretrained models, focused on training and deploying language models that are low-hallucination, structured, and verifiable.",
+    "alignment": "DeepLang AI was incubated from Tsinghua's NLP lab (THUNLP) and BAAI, the same roots as advisor Gene Wen's Tsinghua AI background. Its low-hallucination, structured-and-verifiable language-model and reasoning direction needs math modeling plus Python/C++ engineering, and its foundational work in language modeling, semantic understanding, and knowledge structuring fits Teodor's competitive-math strength and AI reasoning interest — a quality entry point for Tsinghua-affiliated research internships.",
     "fit_reasons": [
-      "清华系 NLP 大模型（THUNLP + 智源孵化），与导师 Gene Wen 的清华 AI 推理背景同源，易获研究型指导",
-      "「低幻觉、结构化可验证」的推理方向，契合 AI reasoning 兴趣与数学建模能力",
-      "语言建模/语义理解/知识结构化岗需要 Python/C++ + 数学，匹配竞赛编程 + 数奥 4 金",
-      "北京总部，研究型实习机会（面向在读学生）"
+      "Tsinghua-affiliated NLP large model (incubated from THUNLP + BAAI), same roots as advisor Gene Wen's Tsinghua AI-reasoning background, easing research mentorship",
+      "The low-hallucination, structured-and-verifiable reasoning direction fits the AI-reasoning interest and math-modeling skills",
+      "Language modeling / semantic understanding / knowledge structuring roles require Python/C++ plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ with research-oriented internship opportunities for students"
     ],
-    "reasoning": "深言科技是清华系 NLP 大模型公司，学术脉络与 Teodor 导师的清华 AI 背景直接相通，且方向落在「结构化可验证的推理」，是研究型实习的理想入口。",
+    "reasoning": "DeepLang AI is a Tsinghua-affiliated NLP large-model company whose academic lineage connects directly with Teodor's advisor's Tsinghua AI background, and whose direction sits in structured, verifiable reasoning — an ideal entry for a research internship.",
     "sources": [
       "https://www.ee.tsinghua.edu.cn/info/1076/4940.htm",
       "http://mp.weixin.qq.com/s?__biz=MzUxODI3MTcwNQ==&mid=2247571152&idx=1&sn=c19f833aa9e62d890cdeaff0b489deb2"
@@ -715,21 +1015,26 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "OrionStar",
     "name_zh": "猎户星空（北京猎户星空科技有限公司）",
-    "city": "北京（总部）",
+    "city": "Beijing (HQ)",
     "founded_year": "2016",
-    "category": "服务机器人 / 企业级大模型 / 端侧推理",
+    "category": "Service robots / enterprise large models / on-device inference",
     "founders": [
-      { "name": "傅盛 (Fu Sheng)", "title": "创始人、董事长（猎豹移动董事长兼 CEO）", "contact": "未公开", "contact_note": "官网 orionstar.com / 猎豹移动公开渠道" }
+      {
+        "name": "傅盛 (Fu Sheng)",
+        "title": "Founder & Chairman (Chairman & CEO of Cheetah Mobile)",
+        "contact": "未公开",
+        "contact_note": "Public channels: orionstar.com / Cheetah Mobile"
+      }
     ],
-    "goal": "打造「真有用」的 AI 机器人与企业应用大模型（Orion 系列），让大模型在企业与终端场景真正落地。",
-    "alignment": "猎户星空发布的 Orion-14B 大模型强调「140 亿参数实现千亿参数效果、可在千元显卡上运行」，本质是「小模型 + 高效端侧/低成本推理」，直接命中 Teodor 的「小设备低延迟低功耗边缘 AI 推理」兴趣；服务机器人「硬件 + AI」的定位，与他的 EE、电路/信号处理背景契合；模型蒸馏/量化/推理优化岗需要数学 + C++/Python，匹配其竞赛功底。",
+    "goal": "Build 'genuinely useful' AI robots and enterprise-application large models (the Orion series), making large models truly land in enterprise and terminal scenarios.",
+    "alignment": "OrionStar's Orion-14B large model emphasizes 'achieving the effect of a 100-billion-parameter model with 14 billion parameters, runnable on a budget GPU' — essentially small models + efficient on-device/low-cost inference, directly hitting Teodor's interest in low-latency, low-power edge AI inference on small devices. Its service-robot 'hardware + AI' positioning fits his EE, circuit/signal-processing background, and its model distillation/quantization/inference-optimization roles require math plus C++/Python, matching his competitive background.",
     "fit_reasons": [
-      "Orion-14B「千元显卡可运行」的小模型高效推理路线，直接命中「低延迟低功耗边缘推理」兴趣",
-      "服务机器人「硬件 + AI」一体化，契合 EE、电路/信号处理与嵌入式背景",
-      "模型蒸馏/量化/推理优化岗需要数学 + C++/Python，匹配竞赛编程 + 数奥 4 金",
-      "北京总部，企业级大模型 + 机器人双赛道，实习场景务实"
+      "Orion-14B's 'runnable on a budget GPU' small-model efficient-inference approach directly hits the low-latency, low-power edge-inference interest",
+      "Service-robot hardware + AI integration fits EE, circuit/signal-processing, and embedded background",
+      "Model distillation/quantization/inference-optimization roles require math plus C++/Python, matching competitive programming and four olympiad golds",
+      "Beijing HQ across two tracks — enterprise large models + robotics — with practical internship scenarios"
     ],
-    "reasoning": "猎户星空把「端侧高效推理」和「机器人硬件 + AI」结合在一起，与 Teodor 的边缘推理兴趣和硬件背景双向契合，是差异化明显的目标。",
+    "reasoning": "OrionStar combines efficient on-device inference with robot hardware + AI, matching Teodor's edge-inference interest and hardware background in both directions — a clearly differentiated target.",
     "sources": [
       "https://pitchhub.36kr.com/project/1679634092675842",
       "https://huggingface.co/OrionStarAI/Orion-14B-Base"
@@ -738,26 +1043,41 @@ window.COMPANY_DATA = JSON.parse(`[
   {
     "name_en": "Megvii",
     "name_zh": "旷视科技（北京旷视科技有限公司）",
-    "city": "北京（总部，海淀区）",
+    "city": "Beijing (HQ, Haidian District)",
     "founded_year": "2011",
-    "category": "计算机视觉 / 边缘 AI / 大模型（AI 四小龙之一）",
+    "category": "Computer vision / edge AI / large models (one of the 'Four AI Dragons')",
     "founders": [
-      { "name": "印奇 (Yin Qi)", "title": "联合创始人（清华姚班；2026 年初转任阶跃星辰 CEO）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" },
-      { "name": "唐文斌", "title": "联合创始人、CTO（清华）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" },
-      { "name": "杨沐", "title": "联合创始人（清华）", "contact": "未公开", "contact_note": "官网 megvii.com 公开" }
+      {
+        "name": "印奇 (Yin Qi)",
+        "title": "Co-founder (Tsinghua's Yao Class; became CEO of StepFun in early 2026)",
+        "contact": "未公开",
+        "contact_note": "Public on megvii.com"
+      },
+      {
+        "name": "唐文斌",
+        "title": "Co-founder & CTO (Tsinghua)",
+        "contact": "未公开",
+        "contact_note": "Public on megvii.com"
+      },
+      {
+        "name": "杨沐",
+        "title": "Co-founder (Tsinghua)",
+        "contact": "未公开",
+        "contact_note": "Public on megvii.com"
+      }
     ],
-    "goal": "用人工智能造福人类——计算机视觉、边缘计算与深度学习框架（天元 MegEngine），推动 AI 在物联与边缘端落地。",
-    "alignment": "旷视是中国「AI 四小龙」之一，深耕 CV、边缘 AI 与端侧部署（天元 MegEngine 框架、端侧推理），与 Teodor 的「边缘 AI 推理 + 信号处理」方向契合；其算法量产与工程化需要扎实的 C++/Python；清华姚班创始团队与导师 Gene Wen 的清华 AI 背景同源，便于建立学术/人脉联系。",
+    "goal": "Benefit humanity with AI — through computer vision, edge computing, and the MegEngine deep-learning framework, advancing AI deployment in IoT and at the edge.",
+    "alignment": "Megvii is one of China's 'Four AI Dragons', deeply engaged in CV, edge AI, and on-device deployment (the MegEngine framework, on-device inference), fitting Teodor's edge-AI-inference + signal-processing direction. Its algorithm production and engineering work requires solid C++/Python, and its Tsinghua Yao Class founding team shares the same Tsinghua AI roots as advisor Gene Wen, easing academic and network connections.",
     "fit_reasons": [
-      "边缘 AI 与端侧部署（天元 MegEngine、端侧推理）契合「小设备低延迟低功耗推理」兴趣",
-      "CV/信号处理 + 算法量产，契合 EE、信号处理与 C++/Python 工程背景",
-      "清华姚班创始团队，与导师 Gene Wen 的清华 AI 背景同源",
-      "北京总部（海淀），AI 四小龙之一，实习体系成熟"
+      "Edge AI and on-device deployment (MegEngine framework, on-device inference) fit the low-latency, low-power inference interest on small devices",
+      "CV/signal processing plus algorithm production fit the EE, signal-processing, and C++/Python engineering background",
+      "Tsinghua Yao Class founding team, sharing the same Tsinghua AI roots as advisor Gene Wen",
+      "Beijing HQ (Haidian), one of the 'Four AI Dragons', with a mature internship system"
     ],
-    "reasoning": "旷视是北京 CV 与边缘 AI 的头部公司，端侧推理方向与 Teodor 的边缘推理兴趣契合，清华系背景也与导师网络相通，是经典的高匹配目标（注：联合创始人印奇 2026 年初已转任阶跃星辰）。",
+    "reasoning": "Megvii is a leading Beijing company in CV and edge AI; its on-device inference direction fits Teodor's edge-inference interest, and its Tsinghua roots connect with his advisor's network — a classic high-fit target (note: co-founder Yin Qi moved to StepFun as CEO in early 2026).",
     "sources": [
       "https://wap.stockstar.com/detail/IG2026012600034536",
       "https://www.tmtpost.com/7857596.html"
     ]
   }
-]`);
+];

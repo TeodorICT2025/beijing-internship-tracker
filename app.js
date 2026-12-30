@@ -1,4 +1,4 @@
-/* Beijing AI internship tracker — reveal 5 companies per day */
+/* Beijing AI inference internship tracker — reveal 5 companies per day */
 (function () {
   "use strict";
 
@@ -30,9 +30,10 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   function fmtDate(dayNumber) {
     const d = new Date(START.getTime() + (dayNumber - 1) * 86400000);
-    return `${d.getMonth() + 1}月${d.getDate()}日`;
+    return `${MONTHS[d.getMonth()]} ${d.getDate()}`;
   }
 
   function linkify(url) {
@@ -46,7 +47,7 @@
   function founderHtml(f) {
     const contact = f.contact && f.contact !== "未公开"
       ? `<div class="f-contact">📬 ${esc(f.contact)}</div>` : "";
-    const note = f.contact_note ? `<div class="f-note">渠道：${esc(f.contact_note)}</div>` : "";
+    const note = f.contact_note ? `<div class="f-note">Source: ${esc(f.contact_note)}</div>` : "";
     return `<li class="founder">
       <div class="f-name">${esc(f.name)}</div>
       <div class="f-title">${esc(f.title)}</div>
@@ -57,32 +58,32 @@
   function cardHtml(c) {
     const founders = (c.founders && c.founders.length)
       ? `<ul class="founders">${c.founders.map(founderHtml).join("")}</ul>`
-      : `<p class="f-note">创始人信息未收录</p>`;
+      : `<p class="f-note">No founder info recorded.</p>`;
     const fits = (c.fit_reasons || []).map((r) => `<li>${esc(r)}</li>`).join("");
     const sources = (c.sources || []).map(linkify).filter(Boolean).join("");
     return `<article class="card">
       <div class="card-top">
-        <h3 class="card-title">${esc(c.name_zh)}<span class="en">${esc(c.name_en)}</span></h3>
+        <h3 class="card-title">${esc(c.name_en)}<span class="en">${esc(c.name_zh)}</span></h3>
         <span class="badge">${esc(c.category || "")}</span>
       </div>
       <div class="meta-row">
         <span class="badge city">📍 ${esc(c.city || "")}</span>
-        <span>成立 ${esc(c.founded_year || "—")}</span>
+        <span>Founded ${esc(c.founded_year || "—")}</span>
       </div>
       <div>
-        <p class="section-label">公司目标</p>
+        <p class="section-label">Company Goal</p>
         <p class="goal">${esc(c.goal || "")}</p>
       </div>
       <div>
-        <p class="section-label">创始人 / 核心高管</p>
+        <p class="section-label">Founders / Key Executives</p>
         ${founders}
       </div>
       <div>
-        <p class="section-label">与你简历的契合点</p>
+        <p class="section-label">Fit with Your Resume</p>
         <p class="goal">${esc(c.alignment || "")}</p>
         <ul class="fits">${fits}</ul>
       </div>
-      <p class="reasoning"><strong>为什么推荐：</strong>${esc(c.reasoning || "")}</p>
+      <p class="reasoning"><strong>Why recommended:</strong> ${esc(c.reasoning || "")}</p>
       <div class="sources">${sources}</div>
     </article>`;
   }
@@ -120,10 +121,10 @@
 
     $("#stat-unlocked").textContent = unlockedCount;
     $("#stat-total").textContent = total;
-    $("#stat-day").textContent = "第 " + dayN + " 天";
-    $("#day-pill").textContent = `第 ${dayN} 天 · 已解锁 ${unlockedCount} 家`;
+    $("#stat-day").textContent = "Day " + dayN;
+    $("#day-pill").textContent = `Day ${dayN} · ${unlockedCount} unlocked`;
     $("#last-updated").textContent =
-      `起始日 ${META.startDate || "—"} · 每天解锁 ${PER_DAY} 家 · 数据更新于 ${META.updatedAt || "—"}`;
+      `Start ${META.startDate || "—"} · ${PER_DAY} per day · data updated ${META.updatedAt || "—"}`;
 
     const timeline = $("#timeline");
 
@@ -132,7 +133,7 @@
       const unlocked = DATA.slice(0, unlockedCount);
       const hits = unlocked.filter((c) => matchesFilter(c, search, cat));
       if (!hits.length) {
-        timeline.innerHTML = `<div class="empty">没有匹配的公司，换个关键词试试。</div>`;
+        timeline.innerHTML = `<div class="empty">No matching companies — try another keyword.</div>`;
         return;
       }
       timeline.innerHTML =
@@ -147,12 +148,12 @@
       const slice = DATA.slice((d - 1) * PER_DAY, d * PER_DAY);
       const unlocked = d <= dayN;
       const head = unlocked
-        ? `<div class="day-head"><span class="day-title">第 ${d} 天</span><span class="day-date">${fmtDate(d)} 解锁</span></div>`
-        : `<div class="day-head locked"><span class="day-title">第 ${d} 天</span><span class="day-date">${fmtDate(d)} 解锁</span><span class="lock-tag">🔒 即将揭晓</span></div>`;
+        ? `<div class="day-head"><span class="day-title">Day ${d}</span><span class="day-date">unlocked ${fmtDate(d)}</span></div>`
+        : `<div class="day-head locked"><span class="day-title">Day ${d}</span><span class="day-date">unlocks ${fmtDate(d)}</span><span class="lock-tag">🔒 Coming soon</span></div>`;
       const body = unlocked
         ? `<div class="grid">${slice.map(cardHtml).join("")}</div>`
         : `<div class="grid">${slice.map(() =>
-            `<article class="card locked-card">🔒 第 ${d} 天 · ${fmtDate(d)} 解锁（每天 5 家）</article>`).join("")}</div>`;
+            `<article class="card locked-card">🔒 Day ${d} · unlocks ${fmtDate(d)} (5/day)</article>`).join("")}</div>`;
       html += `<div class="day-block">${head}${body}</div>`;
     }
     timeline.innerHTML = html;
