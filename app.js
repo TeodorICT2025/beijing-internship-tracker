@@ -1,39 +1,17 @@
-/* Beijing AI inference internship tracker — reveal 5 companies per day */
+/* Beijing AI inference internship tracker — all companies revealed */
 (function () {
   "use strict";
 
   const DATA = window.COMPANY_DATA || [];
   const META = window.COMPANY_META || {};
-  const PER_DAY = META.perDay || 5;
-  const START = parseLocalDate(META.startDate || "2026-12-29");
+  const PER_DAY = META.perDay || 5; // used only to group the list into readable batches of 5
 
   const $ = (sel) => document.querySelector(sel);
-
-  function parseLocalDate(iso) {
-    const [y, m, d] = iso.split("-").map(Number);
-    return new Date(y, m - 1, d);
-  }
-
-  function todayLocal() {
-    const t = new Date();
-    return new Date(t.getFullYear(), t.getMonth(), t.getDate());
-  }
-
-  function dayIndex() {
-    const ms = todayLocal().getTime() - START.getTime();
-    return Math.floor(ms / 86400000) + 1; // 1-based
-  }
 
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-  }
-
-  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  function fmtDate(dayNumber) {
-    const d = new Date(START.getTime() + (dayNumber - 1) * 86400000);
-    return `${MONTHS[d.getMonth()]} ${d.getDate()}`;
   }
 
   function linkify(url) {
@@ -114,47 +92,38 @@
 
   function render() {
     const total = DATA.length;
-    const dayN = dayIndex();
-    const unlockedCount = Math.min(dayN * PER_DAY, total);
     const search = ($("#search").value || "").trim();
     const cat = $("#category-filter").value || "all";
 
-    $("#stat-unlocked").textContent = unlockedCount;
     $("#stat-total").textContent = total;
-    $("#stat-day").textContent = "Day " + dayN;
-    $("#day-pill").textContent = `Day ${dayN} · ${unlockedCount} unlocked`;
+    $("#stat-cats").textContent = categories().length;
+    $("#stat-updated").textContent = META.updatedAt || "—";
+    $("#day-pill").textContent = `${total} companies · all revealed`;
     $("#last-updated").textContent =
-      `Start ${META.startDate || "—"} · ${PER_DAY} per day · data updated ${META.updatedAt || "—"}`;
+      `Data updated ${META.updatedAt || "—"} · grows by ${PER_DAY} companies/day (scheduled)`;
 
     const timeline = $("#timeline");
 
     // Filtered flat view
     if (search || (cat && cat !== "all")) {
-      const unlocked = DATA.slice(0, unlockedCount);
-      const hits = unlocked.filter((c) => matchesFilter(c, search, cat));
+      const hits = DATA.filter((c) => matchesFilter(c, search, cat));
       if (!hits.length) {
         timeline.innerHTML = `<div class="empty">No matching companies — try another keyword.</div>`;
         return;
       }
-      timeline.innerHTML =
-        `<div class="grid">${hits.map(cardHtml).join("")}</div>`;
+      timeline.innerHTML = `<div class="grid">${hits.map(cardHtml).join("")}</div>`;
       return;
     }
 
-    // Day-by-day timeline
-    const days = Math.ceil(total / PER_DAY);
+    // All companies, grouped into readable batches of 5
+    const batches = Math.ceil(total / PER_DAY);
     let html = "";
-    for (let d = 1; d <= days; d++) {
-      const slice = DATA.slice((d - 1) * PER_DAY, d * PER_DAY);
-      const unlocked = d <= dayN;
-      const head = unlocked
-        ? `<div class="day-head"><span class="day-title">Day ${d}</span><span class="day-date">unlocked ${fmtDate(d)}</span></div>`
-        : `<div class="day-head locked"><span class="day-title">Day ${d}</span><span class="day-date">unlocks ${fmtDate(d)}</span><span class="lock-tag">🔒 Coming soon</span></div>`;
-      const body = unlocked
-        ? `<div class="grid">${slice.map(cardHtml).join("")}</div>`
-        : `<div class="grid">${slice.map(() =>
-            `<article class="card locked-card">🔒 Day ${d} · unlocks ${fmtDate(d)} (5/day)</article>`).join("")}</div>`;
-      html += `<div class="day-block">${head}${body}</div>`;
+    for (let b = 1; b <= batches; b++) {
+      const slice = DATA.slice((b - 1) * PER_DAY, b * PER_DAY);
+      html += `<div class="day-block">
+        <div class="day-head"><span class="day-title">Batch ${b}</span><span class="day-date">${slice.length} companies</span></div>
+        <div class="grid">${slice.map(cardHtml).join("")}</div>
+      </div>`;
     }
     timeline.innerHTML = html;
   }
