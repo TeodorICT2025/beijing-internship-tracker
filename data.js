@@ -3,7 +3,7 @@
 window.COMPANY_META = {
   "startDate": "2026-12-29",
   "perDay": 5,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "title": "Beijing · AI Inference Internship Targets",
   "author": "Curated for Teodor Melega",
   "note": "Founder contact info only includes publicly verifiable channels; see each card for details and sources."
@@ -1078,6 +1078,152 @@ window.COMPANY_DATA = [
     "sources": [
       "https://wap.stockstar.com/detail/IG2026012600034536",
       "https://www.tmtpost.com/7857596.html"
+    ]
+  },
+  {
+    "name_en": "Xiaomi",
+    "name_zh": "小米集团（小米科技有限责任公司）",
+    "city": "Beijing (HQ, Haidian District)",
+    "founded_year": "2010",
+    "category": "On-device / edge AI & foundation models (MiMo, consumer AIoT)",
+    "founders": [
+      {
+        "name": "雷军 (Lei Jun)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site campus.hr.xiaomi.com (internship/campus entry)"
+      }
+    ],
+    "goal": "Let everyone in the world enjoy a better life through technology; MiMo spans language, multimodal, and speech models and now runs on-device across phones, speakers, and the 'human-car-home' ecosystem.",
+    "alignment": "Xiaomi ships MiMo as an on-device large model on flagship phones and system-level assistants (HyperOS / Super XiaoAI), which is exactly low-latency, low-power edge inference on consumer hardware. Its Surge chips, AIoT devices, and on-device inference optimization need hardware + math + C++/Python skills, matching Teodor's EE, signal-processing, and competitive-programming background, and Beijing offers a huge, well-structured internship program.",
+    "fit_reasons": [
+      "MiMo runs on-device on phones/speakers/IoT — direct low-latency, low-power edge-inference fit",
+      "The 'human-car-home' ecosystem and Surge chips fit an EE/hardware + embedded background",
+      "On-device model compression, quantization, and inference optimization need C++/Python plus math",
+      "Beijing HQ with one of China's largest, most structured internship programs"
+    ],
+    "reasoning": "Xiaomi is the strongest 'edge AI on consumer hardware' big-tech fit in Beijing — its on-device MiMo model and AIoT ecosystem directly use Teodor's hardware + signal-processing + edge-inference combination.",
+    "sources": [
+      "https://www.chinaz.com/ainews/32528.shtml",
+      "http://www.news.cn/tech/20260908/165881cd696c4f53bc61f77d18ebb183/c.html"
+    ]
+  },
+  {
+    "name_en": "Deep Glint",
+    "name_zh": "格灵深瞳（北京格灵深瞳信息技术股份有限公司）",
+    "city": "Beijing (HQ)",
+    "founded_year": "2013",
+    "category": "Computer vision / edge AI (vision foundation models + edge hardware)",
+    "founders": [
+      {
+        "name": "赵勇 (Zhao Yong)",
+        "title": "Founder, Chairman & Chief Scientist (PhD in Computer Engineering, Brown University)",
+        "contact": "未公开",
+        "contact_note": "Public on deepglint.com (about / management team pages)"
+      }
+    ],
+    "goal": "Make AI benefit humanity and make the world safer, more livable, and healthier — through vision foundation models, multimodal models, and edge hardware spanning model services, AI-native products, and on-device deployment.",
+    "alignment": "Deep Glint (SSE STAR Market 688207, the first A-share AI computer-vision company) spans vision foundation models, edge hardware, and on-device/local deployment. That on-device CV inference is directly relevant to Teodor's edge-AI-inference interest, while its vision/signal processing plus hardware direction matches his SDR, circuit, and C++/Python background — a stable, listed-company internship option in Beijing.",
+    "fit_reasons": [
+      "Edge hardware + on-device/local AI deployment fits the low-latency, low-power edge-inference interest",
+      "Computer vision and video understanding are signal-processing adjacent, matching SDR and EE background",
+      "Model services + edge hardware needs C++/Python plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ, A-share listed (688207) with a mature internship system"
+    ],
+    "reasoning": "Deep Glint is a listed Beijing CV/edge-AI company whose on-device inference and vision-plus-hardware direction is a clean fit for Teodor's edge-inference interest and signal-processing background.",
+    "sources": [
+      "https://www.deepglint.com/about?lang=zh",
+      "https://www.deepglint.com/AboutUs/index.html"
+    ]
+  },
+  {
+    "name_en": "PowerLaw AI",
+    "name_zh": "幂律智能（北京幂律智能科技有限责任公司）",
+    "city": "Beijing (HQ, Tsinghua-affiliated)",
+    "founded_year": "2017",
+    "category": "Legal NLP / domain large models (Tsinghua-affiliated)",
+    "founders": [
+      {
+        "name": "涂存超 (Tu Cunchao)",
+        "title": "Founder & CEO (PhD, Tsinghua Computer Science class of 2013)",
+        "contact": "未公开",
+        "contact_note": "Public via Tsinghua NLP lab / official coverage"
+      }
+    ],
+    "goal": "Advance legal services with technology — applying cutting-edge NLP to the legal domain, with the vision of 'serving 1 million enterprises alongside legal professionals.'",
+    "alignment": "PowerLaw AI is a Tsinghua-affiliated legal-NLP startup (founder from Tsinghua CS, co-researching with the Tsinghua NLP team and Tsinghua Law School, winning the Qian Weichang Chinese Information Processing Science & Technology Award). Its domain-LLM, reasoning, and structured-knowledge work needs math plus Python/C++, and its Tsinghua lineage connects with advisor Gene Wen's network — a research-friendly, reasoning-oriented option for a sophomore.",
+    "fit_reasons": [
+      "Tsinghua NLP lineage (co-research with THUNLP + Tsinghua Law) matches advisor Gene Wen's Tsinghua network",
+      "Legal domain LLMs need reasoning + structured knowledge, fitting the AI-reasoning interest and math background",
+      "NLP/model work requires Python/C++ plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ, small and research-friendly for a student building an AI profile"
+    ],
+    "reasoning": "PowerLaw AI is a Tsinghua-affiliated legal-NLP startup whose reasoning + structured-knowledge direction and academic lineage are a strong match for Teodor's math/reasoning interests and his advisor's Tsinghua network.",
+    "sources": [
+      "http://mp.weixin.qq.com/s?__biz=MzUxODI3MTcwNQ==&mid=2247571278&idx=1&sn=c473839b2f8b56e28667eca1231fac0b",
+      "http://mp.weixin.qq.com/s?__biz=MzUxODI3MTcwNQ==&mid=2247569607&idx=1&sn=578dd8f9ccb2f0e0447da615f63cbfc2"
+    ]
+  },
+  {
+    "name_en": "Kuaishou (Kling)",
+    "name_zh": "快手（北京快手科技有限公司）",
+    "city": "Beijing (HQ, Haidian District)",
+    "founded_year": "2011",
+    "category": "Multimodal / video-generation large models (Kling / 可灵)",
+    "founders": [
+      {
+        "name": "程一笑 (Cheng Yixiao)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site campus.kuaishou.com (internship/campus entry)"
+      },
+      {
+        "name": "宿华 (Su Hua)",
+        "title": "Co-founder & Executive Director",
+        "contact": "未公开",
+        "contact_note": "Public reporting"
+      }
+    ],
+    "goal": "Record the world and record you — Kuaishou's Kling (可灵) video-generation model uses 3D spatiotemporal joint attention to generate 1080p video up to 2 minutes long.",
+    "alignment": "Kling's video-generation pipeline (3D spatiotemporal attention, diffusion/DiT inference) is a heavy inference-optimization problem — exactly the 'make models run faster and cheaper' direction Teodor wants. Its multimodal/vision work connects to his signal-processing interest, and its training/inference optimization and evaluation roles need math plus C++/Python, matching his competitive background. Beijing HQ offers a large, structured internship program.",
+    "fit_reasons": [
+      "Kling video generation requires heavy inference optimization (diffusion/DiT), matching the goal of faster/cheaper inference",
+      "Multimodal/vision and spatiotemporal modeling connect to the signal-processing interest",
+      "Training/inference optimization and evaluation roles need C++/Python plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ with a large, structured internship program"
+    ],
+    "reasoning": "Kuaishou's Kling is a flagship video-generation model whose inference-heavy pipeline is a strong match for Teodor's inference-optimization interest and math/programming background.",
+    "sources": [
+      "https://baike.baidu.com/item/%E5%BF%AB%E6%89%8B/70159947",
+      "https://m.jiemian.com/article/15164197.html"
+    ]
+  },
+  {
+    "name_en": "Agora",
+    "name_zh": "声网（Agora, Inc.）",
+    "city": "Shanghai (HQ), large Beijing office",
+    "founded_year": "2013",
+    "category": "Real-time audio/video (RTE) + conversational AI",
+    "founders": [
+      {
+        "name": "赵斌 (Tony Zhao)",
+        "title": "Founder, Chairman & CEO",
+        "contact": "未公开",
+        "contact_note": "Public via agora.io and company/investor announcements"
+      }
+    ],
+    "goal": "Make real-time engagement possible for everyone — RTE APIs plus conversational AI, spanning real-time voice/video and low-latency AI interaction (RTE + AI).",
+    "alignment": "Agora sits at the intersection of audio/video signal processing and real-time (low-latency) AI — its RTC media processing and conversational-AI realtime API are exactly the 'signal processing + low-latency inference' direction Teodor studies. Its media/algorithm engineering needs strong C++/Python, and its Beijing office works on realtime AI (e.g., with the Beijing humanoid-robot innovation center), matching SDR/signal + edge-inference interests.",
+    "fit_reasons": [
+      "RTC audio/video processing is signal-processing adjacent, matching SDR and circuit/signal background",
+      "Conversational-AI and realtime APIs are low-latency inference, matching the edge-AI-inference interest",
+      "Media/algorithm engineering needs strong C++/Python, matching competitive programming",
+      "Beijing office + Nasdaq-listed company with a mature system"
+    ],
+    "reasoning": "Agora is the strongest 'audio/video signal processing + real-time AI' fit remaining, combining Teodor's signal-processing background with his low-latency-inference interest at its Beijing office.",
+    "sources": [
+      "https://m.sohu.com/a/1102774261_120988576/",
+      "http://tech.china.com.cn/internet/20241026/406311.shtml"
     ]
   }
 ];
