@@ -3,7 +3,7 @@
 window.COMPANY_META = {
   "startDate": "2026-12-29",
   "perDay": 5,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "title": "Beijing · AI Inference Internship Targets",
   "author": "Curated for Teodor Melega",
   "note": "Founder contact info only includes publicly verifiable channels; see each card for details and sources."
@@ -1224,6 +1224,146 @@ window.COMPANY_DATA = [
     "sources": [
       "https://m.sohu.com/a/1102774261_120988576/",
       "http://tech.china.com.cn/internet/20241026/406311.shtml"
+    ]
+  },
+  {
+    "name_en": "BAAI (Beijing Academy of Artificial Intelligence)",
+    "name_zh": "智源研究院（北京智源人工智能研究院）",
+    "city": "Beijing (Haidian, Zhongguancun)",
+    "founded_year": "2018",
+    "category": "AI research institute / foundation models (WuDao → WuJie)",
+    "founders": [
+      {
+        "name": "黄铁军 (Huang Tiejun)",
+        "title": "Chairman (research professor)",
+        "contact": "未公开",
+        "contact_note": "Public on baai.ac.cn"
+      }
+    ],
+    "goal": "Accelerate the next generation of AI — from the WuDao to the WuJie model series, driving the 'three-body interaction' of AI, the physical world, and life sciences through a full-stack open-source foundation-model system.",
+    "alignment": "BAAI is China's flagship AI research institute (Tsinghua/Peking-linked), publisher of the WuDao/WuJie foundation models — a direct match for Teodor's research orientation in AI reasoning/inference and for advisor Gene Wen's Tsinghua network. Its model training/inference, agent, and multimodal teams need strong math plus Python/C++, and its research-internship culture is ideal for a sophomore with a math-competition background.",
+    "fit_reasons": [
+      "Foundation-model research (WuDao → WuJie) directly matches the AI reasoning/inference interest",
+      "Tsinghua/Peking-linked institute network matches advisor Gene Wen's Tsinghua AI background",
+      "Training/inference/agent research needs strong math plus Python/C++, matching competitive programming and four olympiad golds",
+      "Beijing (Zhongguancun), research-internship friendly for a student building a research profile"
+    ],
+    "reasoning": "BAAI is the single most relevant Beijing AI research institution for a research-oriented student — its WuDao/WuJie foundation-model work and Tsinghua ties match Teodor's interests and network.",
+    "sources": [
+      "https://hub-assets-cache.baai.ac.cn/view/55501",
+      "http://www.163.com/dy/article/KV827QKS0514R9OJ.html"
+    ]
+  },
+  {
+    "name_en": "Li Auto",
+    "name_zh": "理想汽车（北京车和家信息技术有限公司）",
+    "city": "Beijing (HQ)",
+    "founded_year": "2015",
+    "category": "Autonomous driving / on-vehicle foundation models (end-to-end + VLM, Mind GPT)",
+    "founders": [
+      {
+        "name": "李想 (Li Xiang)",
+        "title": "Founder & CEO",
+        "contact": "未公开",
+        "contact_note": "Official site lixiang.com / campus recruiting"
+      }
+    ],
+    "goal": "Create a better smart-mobility assistant — end-to-end + VLM autonomous driving and self-developed on-vehicle foundation models (Mind GPT → Mind-4), evolving toward an embodied-intelligence company.",
+    "alignment": "Li Auto's end-to-end + VLM driving and on-vehicle Mind-4 models (about 2× the inference efficiency of mainstream agent models, 208 tokens/s) are heavy edge-inference-on-hardware work — exactly Teodor's edge-AI-inference plus signal-processing direction. Its VLA driver model, hybrid RL training, and inference optimization need math plus C++/Python, matching his background.",
+    "fit_reasons": [
+      "End-to-end + VLM autonomous driving = real-time edge inference on in-vehicle chips, matching the edge-AI-inference interest",
+      "Mind-4's inference efficiency (2× mainstream agents, 208 tokens/s) is exactly the faster/cheaper-inference direction",
+      "Hybrid RL and inference optimization need C++/Python plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ with a large, structured internship program"
+    ],
+    "reasoning": "Li Auto is the strongest Beijing 'on-vehicle edge AI + foundation model' fit — its VLA driving and Mind-4 inference-efficiency work directly match Teodor's edge-inference and math/programming profile.",
+    "sources": [
+      "https://www.ncsti.gov.cn/kjdt/kjrd/202601/t20260130_236834.html",
+      "https://ee.ofweek.com/2026-06/ART-8110-2801-30690928.html"
+    ]
+  },
+  {
+    "name_en": "Galaxy General Robot",
+    "name_zh": "银河通用（北京银河通用机器人有限公司）",
+    "city": "Beijing (HQ)",
+    "founded_year": "2023",
+    "category": "Embodied AI / robotics foundation models (AstraBrain)",
+    "founders": [
+      {
+        "name": "王鹤 (Wang He)",
+        "title": "Founder & CTO (Peking University professor)",
+        "contact": "未公开",
+        "contact_note": "Public via company coverage (e.g., Securities Daily)"
+      }
+    ],
+    "goal": "Build the embodied-intelligence foundation-model stack — the AstraBrain (银河星脑) model system, with industrial robots having logged 1 million hours of fully autonomous operation.",
+    "alignment": "Galaxy General Robot's AstraBrain embodied-AI foundation models run on robots — on-device/edge inference plus hardware, directly matching Teodor's edge-AI-inference and EE background. Its VLA/robot-model training and inference optimization need math plus C++/Python, and its robotics focus connects to his hardware/SDR systems background.",
+    "fit_reasons": [
+      "Embodied-AI foundation models running on robots = edge inference plus hardware, matching the edge-AI-inference interest",
+      "VLA/robot-model training and inference optimization need math plus C++/Python, matching competitive programming and four olympiad golds",
+      "Robotics systems work connects to the EE/circuit/SDR hardware background",
+      "Beijing HQ, a fast-growing embodied-AI leader"
+    ],
+    "reasoning": "Galaxy General Robot is a leading Beijing embodied-AI company whose AstraBrain robot foundation models combine edge inference with hardware — a strong match for Teodor's EE + edge-inference + math profile.",
+    "sources": [
+      "https://finance.sina.cn/2026-12-09/detail-inkcpxyz6297962.d.html",
+      "http://rss.jingjiribao.cn/static/detail.jsp?id=704823"
+    ]
+  },
+  {
+    "name_en": "JD (Yanxi / ChatRhino)",
+    "name_zh": "京东（北京京东世纪贸易有限公司）",
+    "city": "Beijing (HQ, Daxing / Yizhuang)",
+    "founded_year": "1998",
+    "category": "Industry LLM / digital-human & agent commerce (Yanxi 言犀)",
+    "founders": [
+      {
+        "name": "刘强东 (Richard Liu)",
+        "title": "Founder",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site campus.jd.com (internship/campus entry)"
+      }
+    ],
+    "goal": "JD's Yanxi (言犀) large model powers digital-human livestreaming and agent commerce; internal LLM adoption is accelerating, with Yanxi call volume up 100×.",
+    "alignment": "JD's Yanxi work (digital humans, agent commerce, large-scale LLM inference) is applied AI inference at very large scale. Its NLP/multimodal/digital-human and inference-optimization roles need math plus Python/C++, matching Teodor's background, and its mature Beijing internship system offers practical entry points.",
+    "fit_reasons": [
+      "Yanxi digital-human and agent commerce = applied LLM inference at large scale, matching the AI-inference interest",
+      "NLP/multimodal and inference-optimization roles need Python/C++ plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ with a mature campus-recruiting/internship system",
+      "Digital-human and agent work connects to the AI-reasoning interest"
+    ],
+    "reasoning": "JD is a major Beijing big-tech with a fast-growing Yanxi LLM business (call volume up 100×), offering applied large-model inference and agent work at scale.",
+    "sources": [
+      "http://100ec.cn/detail--6667138.html",
+      "https://news.futunn.com/hk/post/69666708/"
+    ]
+  },
+  {
+    "name_en": "Meituan",
+    "name_zh": "美团（北京三快在线科技有限公司）",
+    "city": "Beijing (HQ, Haidian)",
+    "founded_year": "2010",
+    "category": "Physical-world AI / autonomous delivery (unmanned vehicles & drones)",
+    "founders": [
+      {
+        "name": "王兴 (Wang Xing)",
+        "title": "Founder & CEO",
+        "contact": "未公开",
+        "contact_note": "Campus recruiting site campus.meituan.com (internship/campus entry)"
+      }
+    ],
+    "goal": "Embed AI into its physical-world service network — autonomous delivery vehicles (China's largest fleet) and drones (780k+ orders globally) as a 'physical-world AI foundation.'",
+    "alignment": "Meituan's AI strategy embeds inference into the physical world (autonomous delivery, scheduling/decision agents) — edge inference on delivery robots/vehicles, matching Teodor's edge-AI-inference plus EE/systems interest. Its perception/planning and ML-platform roles need math plus C++/Python, and it offers a large, mature Beijing internship program.",
+    "fit_reasons": [
+      "Autonomous delivery = edge inference on robots/vehicles, matching the edge-AI-inference interest",
+      "'Physical-world AI' scheduling and decision agents = reasoning plus systems, matching the AI-reasoning interest",
+      "Perception/planning and ML-platform roles need C++/Python plus math, matching competitive programming and four olympiad golds",
+      "Beijing HQ with a large, mature internship program"
+    ],
+    "reasoning": "Meituan's physical-world AI (unmanned vehicles/drones, decision agents) is a distinctive edge-inference-at-scale direction matching Teodor's edge-AI plus systems/math profile.",
+    "sources": [
+      "https://m.163.com/dy/article/KQ0T370E05198CJN.html",
+      "https://m.21jingji.com/article/20261204/herald/ebd90cf38b0c62b1488cbe02654244c4.html"
     ]
   }
 ];
